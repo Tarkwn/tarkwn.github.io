@@ -1,4 +1,4 @@
-OWNERDOMAIN=tarkwn.github.io
+OWNERDOMAIN=tarkwn.com
 
 # Google AdMob
 google.com, pub-3467437710919965, DIRECT, f08c47fec0942fa0
