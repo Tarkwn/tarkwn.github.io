@@ -1,2 +1,2 @@
 # tarkwn.github.io
-Tarkwn developer site (app-ads.txt)
+Tarkwn studio site, served at https://tarkwn.com (CNAME) with app-ads.txt at the root.

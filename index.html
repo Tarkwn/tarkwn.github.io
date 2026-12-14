@@ -4,53 +4,110 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tarkwn — Mobile games</title>
-<meta name="description" content="Tarkwn makes small mobile games: Inkfall, Weft: Fill-In Puzzles, Pro Sort and Zigline.">
-<style>
-  :root { --bg: #f7f5f0; --fg: #1b1b1b; --muted: #5d5d5d; --card: #ffffff; --line: #e2ded5; --accent: #2b2b2b; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #141414; --fg: #ececec; --muted: #a3a3a3; --card: #1d1d1d; --line: #2e2e2e; --accent: #f0f0f0; } }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 48px 16px 64px; }
-  h1 { font-size: 2rem; margin: 0 0 4px; }
-  .lead { color: var(--muted); margin: 0 0 32px; }
-  .game { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin-bottom: 16px; }
-  .game h2 { font-size: 1.25rem; margin: 0 0 6px; }
-  .game p { margin: 0 0 10px; }
-  .links a { color: var(--accent); margin-right: 16px; }
-  .soon { color: var(--muted); }
-  footer { color: var(--muted); font-size: .9rem; margin-top: 32px; }
-  footer a { color: inherit; }
-</style>
+<meta name="description" content="Tarkwn is an independent studio making mobile games: Inkfall, Pro Sort, Weft: Fill-In Puzzles and Zigline.">
+<link rel="canonical" href="https://tarkwn.com/">
+<link rel="icon" href="/assets/favicon.png">
+<meta property="og:title" content="Tarkwn — Mobile games">
+<meta property="og:description" content="Small, polished mobile games by an independent studio.">
+<meta property="og:image" content="https://tarkwn.com/assets/inkfall/feature.jpg">
+<meta property="og:url" content="https://tarkwn.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="brand-dot"></span>TARKWN</a>
+    <nav class="nav">
+      <a href="/#games">Games</a>
+      <a href="/inkfall/">Inkfall</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+
 <main>
-  <h1>Tarkwn</h1>
-  <p class="lead">Small mobile games by an independent developer.</p>
+  <div class="wrap hero">
+    <p class="eyebrow">Independent game studio</p>
+    <h1>Small games, made with care.</h1>
+    <p class="lead">Tarkwn makes mobile games you can pick up in a minute and keep playing for months: a co-op horde survival, cozy puzzles and quick reflex challenges.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="/inkfall/">Play Inkfall</a>
+      <a class="btn btn-ghost" href="#games">All games</a>
+    </div>
+  </div>
 
-  <section class="game">
-    <h2>Inkfall</h2>
-    <p>Survive the ink-black horde solo or in online co-op. Pick a gun, fuse elements, draft upgrades and take down bosses in a fast survival roguelite.</p>
-    <p class="links"><span class="soon">Google Play: coming soon</span> <a href="https://tarkwn.github.io/inkfall-privacy/">Privacy policy</a></p>
+  <div class="wrap">
+    <a class="featured" href="/inkfall/" style="display:block;text-decoration:none">
+      <picture>
+        <source srcset="/assets/inkfall/feature.webp" type="image/webp">
+        <img src="/assets/inkfall/feature.jpg" alt="Inkfall — a stickman surrounded by the ink-black horde" width="1024" height="500">
+      </picture>
+      <div class="featured-body">
+        <div>
+          <h2>Inkfall</h2>
+          <p>Survive the ink-black horde solo or in online co-op.</p>
+        </div>
+        <span class="btn btn-primary">See the game →</span>
+      </div>
+    </a>
+  </div>
+
+  <section id="games">
+    <div class="wrap">
+      <h2 class="section-title">Our games</h2>
+      <div class="grid">
+        <article class="game">
+          <img src="/assets/icon-inkfall.webp" alt="Inkfall icon" width="72" height="72">
+          <h3>Inkfall</h3>
+          <p>A fast survival roguelite. Pick a gun, fuse elements, draft upgrades and take down bosses, alone or with a friend.</p>
+          <div class="links">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.tarkwn.Inkfall">Google Play</a>
+            <a href="/inkfall/">More</a>
+            <a href="/inkfall-privacy/">Privacy</a>
+          </div>
+        </article>
+        <article class="game">
+          <img src="/assets/icon-prosort.webp" alt="Pro Sort icon" width="72" height="72">
+          <h3>Pro Sort</h3>
+          <p>A shelf-matching puzzle. Place the products on the shelves, clear the rows and keep the store tidy.</p>
+          <div class="links">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.tarkwn.proshorts">Google Play</a>
+            <a href="/prosort-privacy/">Privacy</a>
+          </div>
+        </article>
+        <article class="game">
+          <img src="/assets/icon-weft.webp" alt="Weft icon" width="72" height="72">
+          <h3>Weft: Fill-In Puzzles</h3>
+          <p>Fill-in puzzles with words and numbers. Fit every entry into the grid, one clean placement at a time.</p>
+          <div class="links">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.tarkwn.weft">Google Play</a>
+            <a href="/weft-privacy/">Privacy</a>
+          </div>
+        </article>
+        <article class="game">
+          <img src="/assets/icon-zigline.webp" alt="Zigline icon" width="72" height="72">
+          <h3>Zigline</h3>
+          <p>A one-touch reflex game. Zig, zag and keep the ball clear of the spinning saws.</p>
+          <div class="links">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.tarkwn.zigline">Google Play</a>
+            <a href="/zigline-privacy/">Privacy</a>
+          </div>
+        </article>
+      </div>
+    </div>
   </section>
-
-  <section class="game">
-    <h2>Weft: Fill-In Puzzles</h2>
-    <p class="links"><a href="https://tarkwn.github.io/weft-privacy/">Privacy policy</a></p>
-  </section>
-
-  <section class="game">
-    <h2>Pro Sort</h2>
-    <p class="links"><a href="https://tarkwn.github.io/prosort-privacy/">Privacy policy</a></p>
-  </section>
-
-  <section class="game">
-    <h2>Zigline</h2>
-    <p class="links"><a href="https://tarkwn.github.io/zigline-privacy/">Privacy policy</a></p>
-  </section>
-
-  <footer>
-    <p>Contact: <a href="mailto:slmrkn@hotmail.com">slmrkn@hotmail.com</a> · <a href="/app-ads.txt">app-ads.txt</a></p>
-  </footer>
 </main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a href="/contact/">Contact</a>
+      <a href="https://www.tiktok.com/@tarkwngames">TikTok</a>
+      <a href="/app-ads.txt">app-ads.txt</a>
+    </div>
+    <div>© 2026 Tarkwn</div>
+  </div>
+</footer>
 </body>
 </html>
