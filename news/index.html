@@ -37,6 +37,61 @@
 
     <!-- Newest post first. Copy an <article> block to add a new one. -->
 
+    <article class="post" id="map-lighting">
+      <div class="compare" id="lighting-compare">
+        <img class="after" src="/assets/inkfall/lighting/dungeon-after.webp" alt="The Dungeon with the new lighting" width="1120" height="630">
+        <img class="before" src="/assets/inkfall/lighting/dungeon-before.webp" alt="The Dungeon with the current lighting" width="1120" height="630">
+        <span class="lbl lbl-before">NOW</span><span class="lbl lbl-after">NEXT UPDATE</span>
+        <span class="bar"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Drag to compare the current and new lighting">
+      </div>
+      <div class="map-tabs" role="group" aria-label="Map">
+        <button type="button" data-map="dungeon" aria-pressed="true">Dungeon</button>
+        <button type="button" data-map="library" aria-pressed="false">Old Library</button>
+        <button type="button" data-map="ruined-city" aria-pressed="false">Ruined City</button>
+        <button type="button" data-map="cavern" aria-pressed="false">Cavern</button>
+        <button type="button" data-map="moonlit-pass" aria-pressed="false">Moonlit Pass</button>
+      </div>
+      <p class="map-caption" id="lighting-caption" aria-live="polite">Warm lantern light falls across the stones and chains, and sparks rise from the open braziers.</p>
+      <div class="post-body">
+        <div class="post-meta"><img src="/assets/icon-inkfall.webp" alt=""><span class="tag tag-soon">COMING SOON</span><span>Inkfall · next update</span></div>
+        <h2>The maps are getting new lighting</h2>
+        <p>In the next Inkfall update every map gets a lighting pass. Light now picks out stone, wood, metal and rock, and every map reads with more depth. Drag the slider above to compare.</p>
+        <div class="gallery">
+          <img src="/assets/inkfall/lighting/close-dungeon.webp" alt="Close-up of a brazier in the Dungeon" width="1280" height="720" loading="lazy">
+          <img src="/assets/inkfall/lighting/close-library.webp" alt="Close-up of the Old Library shelves" width="1280" height="720" loading="lazy">
+          <img src="/assets/inkfall/lighting/close-ruined-city.webp" alt="Close-up of the Ruined City walls" width="1280" height="720" loading="lazy">
+          <img src="/assets/inkfall/lighting/close-cavern.webp" alt="Close-up of the Cavern rocks" width="1280" height="720" loading="lazy">
+        </div>
+        <p>The new look is tuned for Performance mode too, so lower-end phones get it as well.</p>
+      </div>
+    </article>
+    <script>
+    (() => {
+      const box = document.getElementById('lighting-compare');
+      const [after, before] = box.querySelectorAll('img');
+      const range = box.querySelector('input');
+      const caption = document.getElementById('lighting-caption');
+      const captions = {
+        'dungeon': 'Warm lantern light falls across the stones and chains, and sparks rise from the open braziers.',
+        'library': 'Wooden shelves, book spines and gilding each catch the light in their own way.',
+        'ruined-city': 'Cold sky light picks out the edges of the broken walls and window frames.',
+        'cavern': 'Warm rock faces now stand apart from the cracks that stay in shadow.',
+        'moonlit-pass': 'Moonlight gathers on the painted stones and the tips of the grass.'
+      };
+      range.addEventListener('input', () => box.style.setProperty('--split', range.value + '%'));
+      document.querySelectorAll('.map-tabs button').forEach(b => b.addEventListener('click', () => {
+        const map = b.dataset.map, name = b.textContent;
+        after.src = `/assets/inkfall/lighting/${map}-after.webp`;
+        before.src = `/assets/inkfall/lighting/${map}-before.webp`;
+        after.alt = `${name} with the new lighting`;
+        before.alt = `${name} with the current lighting`;
+        caption.textContent = captions[map];
+        document.querySelectorAll('.map-tabs button').forEach(o => o.setAttribute('aria-pressed', o === b));
+      }));
+    })();
+    </script>
+
     <article class="post" id="new-site">
       <div class="post-body">
         <div class="post-meta"><span class="tag">STUDIO</span><time datetime="2026-12-14">14 December 2026</time></div>
