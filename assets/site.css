@@ -64,10 +64,10 @@ section { padding: 48px 0; }
 .game img { width: 72px; height: 72px; border-radius: 16px; margin-bottom: 16px; }
 .game h3 { margin: 0 0 6px; font-size: 1.1rem; }
 .game p { margin: 0 0 16px; color: var(--muted); font-size: .95rem; flex: 1; }
-.game .links { display: flex; flex-wrap: wrap; gap: 14px; font-size: .9rem; }
-.game .links a { color: var(--fg); text-decoration: none; border-bottom: 1px solid var(--line); }
-.game .links a:hover { border-color: var(--accent); }
-.game .links a.play { color: var(--accent); border-color: var(--accent-soft); font-weight: 700; }
+.game .links, .press-game .links { display: flex; flex-wrap: wrap; gap: 14px; font-size: .9rem; }
+.game .links a, .press-game .links a { color: var(--fg); text-decoration: none; border-bottom: 1px solid var(--line); }
+.game .links a:hover, .press-game .links a:hover { border-color: var(--accent); }
+.game .links a.play, .press-game .links a.play { color: var(--accent); border-color: var(--accent-soft); font-weight: 700; }
 
 /* Game page */
 .game-hero { padding: 48px 0 24px; }
@@ -172,3 +172,20 @@ footer a:hover { color: var(--fg); }
 .lb-prev { left: 16px; top: 50%; transform: translateY(-50%); }
 .lb-next { right: 16px; top: 50%; transform: translateY(-50%); }
 .lb-nav[hidden] { display: none; }
+
+/* Portrait screenshots */
+.shots-tall { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+.shots-tall img { aspect-ratio: auto; height: auto; }
+
+/* Text pages and press kit */
+.prose h2 { font-size: 1.25rem; margin: 28px 0 6px; }
+.press-logo { background: #000; border: 1px solid var(--line); border-radius: var(--radius); padding: 40px; display: flex; justify-content: center; }
+.press-logo img { width: min(520px, 100%); }
+.press-note { color: var(--muted); margin: -6px 0 18px; }
+.press-games { display: grid; gap: 16px; }
+.press-game { display: flex; gap: 18px; align-items: flex-start; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+.press-game img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
+.press-game h3 { margin: 0 0 2px; }
+.press-game p { margin: 0 0 10px; color: var(--muted); }
+.press-meta { font-size: .85rem; }
+@media (max-width: 560px) { .press-game { flex-direction: column; } }
