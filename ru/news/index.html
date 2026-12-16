@@ -80,8 +80,8 @@
 </article>
 <article class="post" id="map-lighting">
 <div class="compare" id="lighting-compare">
-<img alt="Подземелье в следующем обновлении" class="after" height="810" src="/assets/inkfall/lighting/dungeon-after.webp?v=2" width="1440"/>
-<img alt="Подземелье сейчас" class="before" height="810" src="/assets/inkfall/lighting/dungeon-before.webp?v=2" width="1440"/>
+<img alt="Подземелье в следующем обновлении" class="after" height="810" src="/assets/inkfall/lighting/dungeon-after.webp?v=3" width="1440"/>
+<img alt="Подземелье сейчас" class="before" height="810" src="/assets/inkfall/lighting/dungeon-before.webp?v=3" width="1440"/>
 <span class="lbl lbl-before">СЕЙЧАС</span><span class="lbl lbl-after">СЛЕДУЮЩЕЕ ОБНОВЛЕНИЕ</span>
 <span class="bar"></span>
 <input aria-label="Потяните, чтобы сравнить карты сейчас и в следующем обновлении" max="100" min="0" type="range" value="50"/>
@@ -103,10 +103,10 @@
 <h2>Перестроенные карты с новым освещением</h2>
 <p>В следующем обновлении Inkfall каждая карта перестроена: новые модели стен, полок, зданий, камней и травы, а поверх — новое освещение, в том числе на новой <a class="more" href="#abandoned-station">Заброшенной станции</a>. Потяните ползунок выше, чтобы сравнить, и переключитесь на <b>Модели крупным планом</b>, чтобы рассмотреть новые модели.</p>
 <div class="gallery">
-<img alt="Жаровня у новых стен Подземелья" height="720" loading="lazy" src="/assets/inkfall/lighting/close-dungeon.webp?v=2" width="1280"/>
-<img alt="Стол для чтения среди новых полок Старой библиотеки" height="720" loading="lazy" src="/assets/inkfall/lighting/close-library.webp?v=2" width="1280"/>
-<img alt="Улица с часовой башней в Разрушенном городе" height="720" loading="lazy" src="/assets/inkfall/lighting/close-ruined-city.webp?v=2" width="1280"/>
-<img alt="Новые скопления камней в Пещере" height="720" loading="lazy" src="/assets/inkfall/lighting/close-cavern.webp?v=2" width="1280"/>
+<img alt="Жаровня у новых стен Подземелья" height="720" loading="lazy" src="/assets/inkfall/lighting/close-dungeon.webp?v=3" width="1280"/>
+<img alt="Стол для чтения среди новых полок Старой библиотеки" height="720" loading="lazy" src="/assets/inkfall/lighting/close-library.webp?v=3" width="1280"/>
+<img alt="Улица с часовой башней в Разрушенном городе" height="720" loading="lazy" src="/assets/inkfall/lighting/close-ruined-city.webp?v=3" width="1280"/>
+<img alt="Новые скопления камней в Пещере" height="720" loading="lazy" src="/assets/inkfall/lighting/close-cavern.webp?v=3" width="1280"/>
 </div>
 <p>Новый облик настроен и для режима производительности, так что его получат и более слабые телефоны.</p>
 </div>
@@ -138,8 +138,8 @@
       function show() {
         const name = document.querySelector(`[data-map="${map}"]`).textContent;
         const suffix = view === 'model' ? '-model' : '';
-        after.src = `/assets/inkfall/lighting/${map}${suffix}-after.webp?v=2`;
-        before.src = `/assets/inkfall/lighting/${map}${suffix}-before.webp?v=2`;
+        after.src = `/assets/inkfall/lighting/${map}${suffix}-after.webp?v=3`;
+        before.src = `/assets/inkfall/lighting/${map}${suffix}-before.webp?v=3`;
         const lower = el => el.textContent.toLocaleLowerCase(document.documentElement.lang);
         after.alt = `${name} · ${lower(box.querySelector('.lbl-after'))}`;
         before.alt = `${name} · ${lower(box.querySelector('.lbl-before'))}`;

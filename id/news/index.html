@@ -80,8 +80,8 @@
 </article>
 <article class="post" id="map-lighting">
 <div class="compare" id="lighting-compare">
-<img alt="Penjara Bawah Tanah di pembaruan berikutnya" class="after" height="810" src="/assets/inkfall/lighting/dungeon-after.webp?v=2" width="1440"/>
-<img alt="Penjara Bawah Tanah saat ini" class="before" height="810" src="/assets/inkfall/lighting/dungeon-before.webp?v=2" width="1440"/>
+<img alt="Penjara Bawah Tanah di pembaruan berikutnya" class="after" height="810" src="/assets/inkfall/lighting/dungeon-after.webp?v=3" width="1440"/>
+<img alt="Penjara Bawah Tanah saat ini" class="before" height="810" src="/assets/inkfall/lighting/dungeon-before.webp?v=3" width="1440"/>
 <span class="lbl lbl-before">SEKARANG</span><span class="lbl lbl-after">PEMBARUAN BERIKUTNYA</span>
 <span class="bar"></span>
 <input aria-label="Geser untuk membandingkan peta saat ini dan di pembaruan berikutnya" max="100" min="0" type="range" value="50"/>
@@ -103,10 +103,10 @@
 <h2>Peta dibangun ulang dengan pencahayaan baru</h2>
 <p>Di pembaruan Inkfall berikutnya, setiap peta dibangun ulang: model baru untuk dinding, rak, bangunan, batu, dan rumput, ditambah pencahayaan baru, termasuk di <a class="more" href="#abandoned-station">Stasiun Terbengkalai</a> yang baru. Geser penggeser di atas untuk membandingkan, lalu beralih ke <b>Model dari dekat</b> untuk melihat model baru lebih dekat.</p>
 <div class="gallery">
-<img alt="Anglo di depan dinding baru Penjara Bawah Tanah" height="720" loading="lazy" src="/assets/inkfall/lighting/close-dungeon.webp?v=2" width="1280"/>
-<img alt="Meja baca di antara rak baru Perpustakaan Tua" height="720" loading="lazy" src="/assets/inkfall/lighting/close-library.webp?v=2" width="1280"/>
-<img alt="Jalan menara jam di Kota Runtuh" height="720" loading="lazy" src="/assets/inkfall/lighting/close-ruined-city.webp?v=2" width="1280"/>
-<img alt="Kelompok batu baru di Gua" height="720" loading="lazy" src="/assets/inkfall/lighting/close-cavern.webp?v=2" width="1280"/>
+<img alt="Anglo di depan dinding baru Penjara Bawah Tanah" height="720" loading="lazy" src="/assets/inkfall/lighting/close-dungeon.webp?v=3" width="1280"/>
+<img alt="Meja baca di antara rak baru Perpustakaan Tua" height="720" loading="lazy" src="/assets/inkfall/lighting/close-library.webp?v=3" width="1280"/>
+<img alt="Jalan menara jam di Kota Runtuh" height="720" loading="lazy" src="/assets/inkfall/lighting/close-ruined-city.webp?v=3" width="1280"/>
+<img alt="Kelompok batu baru di Gua" height="720" loading="lazy" src="/assets/inkfall/lighting/close-cavern.webp?v=3" width="1280"/>
 </div>
 <p>Tampilan baru ini juga disesuaikan untuk mode Performa, jadi ponsel kelas bawah juga mendapatkannya.</p>
 </div>
@@ -138,8 +138,8 @@
       function show() {
         const name = document.querySelector(`[data-map="${map}"]`).textContent;
         const suffix = view === 'model' ? '-model' : '';
-        after.src = `/assets/inkfall/lighting/${map}${suffix}-after.webp?v=2`;
-        before.src = `/assets/inkfall/lighting/${map}${suffix}-before.webp?v=2`;
+        after.src = `/assets/inkfall/lighting/${map}${suffix}-after.webp?v=3`;
+        before.src = `/assets/inkfall/lighting/${map}${suffix}-before.webp?v=3`;
         const lower = el => el.textContent.toLocaleLowerCase(document.documentElement.lang);
         after.alt = `${name} · ${lower(box.querySelector('.lbl-after'))}`;
         before.alt = `${name} · ${lower(box.querySelector('.lbl-before'))}`;

@@ -88,8 +88,8 @@
 
     <article class="post" id="map-lighting">
       <div class="compare" id="lighting-compare">
-        <img class="after" src="/assets/inkfall/lighting/dungeon-after.webp?v=2" alt="The Dungeon in the next update" width="1440" height="810">
-        <img class="before" src="/assets/inkfall/lighting/dungeon-before.webp?v=2" alt="The Dungeon now" width="1440" height="810">
+        <img class="after" src="/assets/inkfall/lighting/dungeon-after.webp?v=3" alt="The Dungeon in the next update" width="1440" height="810">
+        <img class="before" src="/assets/inkfall/lighting/dungeon-before.webp?v=3" alt="The Dungeon now" width="1440" height="810">
         <span class="lbl lbl-before">NOW</span><span class="lbl lbl-after">NEXT UPDATE</span>
         <span class="bar"></span>
         <input type="range" min="0" max="100" value="50" aria-label="Drag to compare the maps now and in the next update">
@@ -111,10 +111,10 @@
         <h2>Rebuilt maps with new lighting</h2>
         <p>In the next Inkfall update every map is rebuilt: new models for the walls, shelves, buildings, rocks and grass, and a lighting pass on top, including the new <a class="more" href="#abandoned-station">Abandoned Station</a>. Drag the slider above to compare, and switch to <b>Model close-up</b> to see the new models up close.</p>
         <div class="gallery">
-          <img src="/assets/inkfall/lighting/close-dungeon.webp?v=2" alt="A brazier against the new Dungeon walls" width="1280" height="720" loading="lazy">
-          <img src="/assets/inkfall/lighting/close-library.webp?v=2" alt="A reading desk between the new Old Library shelves" width="1280" height="720" loading="lazy">
-          <img src="/assets/inkfall/lighting/close-ruined-city.webp?v=2" alt="The clock tower street in the Ruined City" width="1280" height="720" loading="lazy">
-          <img src="/assets/inkfall/lighting/close-cavern.webp?v=2" alt="The new rock clusters in the Cavern" width="1280" height="720" loading="lazy">
+          <img src="/assets/inkfall/lighting/close-dungeon.webp?v=3" alt="A brazier against the new Dungeon walls" width="1280" height="720" loading="lazy">
+          <img src="/assets/inkfall/lighting/close-library.webp?v=3" alt="A reading desk between the new Old Library shelves" width="1280" height="720" loading="lazy">
+          <img src="/assets/inkfall/lighting/close-ruined-city.webp?v=3" alt="The clock tower street in the Ruined City" width="1280" height="720" loading="lazy">
+          <img src="/assets/inkfall/lighting/close-cavern.webp?v=3" alt="The new rock clusters in the Cavern" width="1280" height="720" loading="lazy">
         </div>
         <p>The new look is tuned for Performance mode too, so lower-end phones get it as well.</p>
       </div>
@@ -146,8 +146,8 @@
       function show() {
         const name = document.querySelector(`[data-map="${map}"]`).textContent;
         const suffix = view === 'model' ? '-model' : '';
-        after.src = `/assets/inkfall/lighting/${map}${suffix}-after.webp?v=2`;
-        before.src = `/assets/inkfall/lighting/${map}${suffix}-before.webp?v=2`;
+        after.src = `/assets/inkfall/lighting/${map}${suffix}-after.webp?v=3`;
+        before.src = `/assets/inkfall/lighting/${map}${suffix}-before.webp?v=3`;
         const lower = el => el.textContent.toLocaleLowerCase(document.documentElement.lang);
         after.alt = `${name} · ${lower(box.querySelector('.lbl-after'))}`;
         before.alt = `${name} · ${lower(box.querySelector('.lbl-before'))}`;

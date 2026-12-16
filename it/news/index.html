@@ -80,8 +80,8 @@
 </article>
 <article class="post" id="map-lighting">
 <div class="compare" id="lighting-compare">
-<img alt="Il Dongione nel prossimo aggiornamento" class="after" height="810" src="/assets/inkfall/lighting/dungeon-after.webp?v=2" width="1440"/>
-<img alt="Il Dongione oggi" class="before" height="810" src="/assets/inkfall/lighting/dungeon-before.webp?v=2" width="1440"/>
+<img alt="Il Dongione nel prossimo aggiornamento" class="after" height="810" src="/assets/inkfall/lighting/dungeon-after.webp?v=3" width="1440"/>
+<img alt="Il Dongione oggi" class="before" height="810" src="/assets/inkfall/lighting/dungeon-before.webp?v=3" width="1440"/>
 <span class="lbl lbl-before">OGGI</span><span class="lbl lbl-after">PROSSIMO AGGIORNAMENTO</span>
 <span class="bar"></span>
 <input aria-label="Trascina per confrontare le mappe di oggi e del prossimo aggiornamento" max="100" min="0" type="range" value="50"/>
@@ -103,10 +103,10 @@
 <h2>Mappe ricostruite con una nuova illuminazione</h2>
 <p>Nel prossimo aggiornamento di Inkfall ogni mappa viene ricostruita: nuovi modelli per muri, scaffali, edifici, rocce ed erba, con una nuova illuminazione, compresa la nuova <a class="more" href="#abandoned-station">Stazione Abbandonata</a>. Trascina il cursore qui sopra per confrontare e passa a <b>Primo piano dei modelli</b> per vedere da vicino i nuovi modelli.</p>
 <div class="gallery">
-<img alt="Un braciere davanti ai nuovi muri del Dongione" height="720" loading="lazy" src="/assets/inkfall/lighting/close-dungeon.webp?v=2" width="1280"/>
-<img alt="Un leggio tra i nuovi scaffali della Vecchia Biblioteca" height="720" loading="lazy" src="/assets/inkfall/lighting/close-library.webp?v=2" width="1280"/>
-<img alt="La via della torre dell'orologio nella Città in Rovina" height="720" loading="lazy" src="/assets/inkfall/lighting/close-ruined-city.webp?v=2" width="1280"/>
-<img alt="I nuovi gruppi di rocce nella Caverna" height="720" loading="lazy" src="/assets/inkfall/lighting/close-cavern.webp?v=2" width="1280"/>
+<img alt="Un braciere davanti ai nuovi muri del Dongione" height="720" loading="lazy" src="/assets/inkfall/lighting/close-dungeon.webp?v=3" width="1280"/>
+<img alt="Un leggio tra i nuovi scaffali della Vecchia Biblioteca" height="720" loading="lazy" src="/assets/inkfall/lighting/close-library.webp?v=3" width="1280"/>
+<img alt="La via della torre dell'orologio nella Città in Rovina" height="720" loading="lazy" src="/assets/inkfall/lighting/close-ruined-city.webp?v=3" width="1280"/>
+<img alt="I nuovi gruppi di rocce nella Caverna" height="720" loading="lazy" src="/assets/inkfall/lighting/close-cavern.webp?v=3" width="1280"/>
 </div>
 <p>Il nuovo aspetto è ottimizzato anche per la modalità Prestazioni, quindi arriva anche sui telefoni meno potenti.</p>
 </div>
@@ -138,8 +138,8 @@
       function show() {
         const name = document.querySelector(`[data-map="${map}"]`).textContent;
         const suffix = view === 'model' ? '-model' : '';
-        after.src = `/assets/inkfall/lighting/${map}${suffix}-after.webp?v=2`;
-        before.src = `/assets/inkfall/lighting/${map}${suffix}-before.webp?v=2`;
+        after.src = `/assets/inkfall/lighting/${map}${suffix}-after.webp?v=3`;
+        before.src = `/assets/inkfall/lighting/${map}${suffix}-before.webp?v=3`;
         const lower = el => el.textContent.toLocaleLowerCase(document.documentElement.lang);
         after.alt = `${name} · ${lower(box.querySelector('.lbl-after'))}`;
         before.alt = `${name} · ${lower(box.querySelector('.lbl-before'))}`;

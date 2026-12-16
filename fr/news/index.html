@@ -80,8 +80,8 @@
 </article>
 <article class="post" id="map-lighting">
 <div class="compare" id="lighting-compare">
-<img alt="Le Donjon dans la prochaine mise à jour" class="after" height="810" src="/assets/inkfall/lighting/dungeon-after.webp?v=2" width="1440"/>
-<img alt="Le Donjon aujourd'hui" class="before" height="810" src="/assets/inkfall/lighting/dungeon-before.webp?v=2" width="1440"/>
+<img alt="Le Donjon dans la prochaine mise à jour" class="after" height="810" src="/assets/inkfall/lighting/dungeon-after.webp?v=3" width="1440"/>
+<img alt="Le Donjon aujourd'hui" class="before" height="810" src="/assets/inkfall/lighting/dungeon-before.webp?v=3" width="1440"/>
 <span class="lbl lbl-before">AUJOURD'HUI</span><span class="lbl lbl-after">PROCHAINE MISE À JOUR</span>
 <span class="bar"></span>
 <input aria-label="Faites glisser pour comparer les cartes aujourd'hui et dans la prochaine mise à jour" max="100" min="0" type="range" value="50"/>
@@ -103,10 +103,10 @@
 <h2>Des cartes reconstruites et un nouvel éclairage</h2>
 <p>Dans la prochaine mise à jour d'Inkfall, chaque carte est reconstruite : nouveaux modèles pour les murs, étagères, bâtiments, rochers et herbes, avec un nouvel éclairage par-dessus, y compris dans la nouvelle <a class="more" href="#abandoned-station">Gare abandonnée</a>. Faites glisser le curseur ci-dessus pour comparer, et passez en <b>Gros plan des modèles</b> pour voir les nouveaux modèles de près.</p>
 <div class="gallery">
-<img alt="Un brasero devant les nouveaux murs du Donjon" height="720" loading="lazy" src="/assets/inkfall/lighting/close-dungeon.webp?v=2" width="1280"/>
-<img alt="Un pupitre de lecture entre les nouvelles étagères de la Vieille Bibliothèque" height="720" loading="lazy" src="/assets/inkfall/lighting/close-library.webp?v=2" width="1280"/>
-<img alt="La rue de la tour de l'horloge dans la Ville en ruines" height="720" loading="lazy" src="/assets/inkfall/lighting/close-ruined-city.webp?v=2" width="1280"/>
-<img alt="Les nouveaux amas de rochers de la Caverne" height="720" loading="lazy" src="/assets/inkfall/lighting/close-cavern.webp?v=2" width="1280"/>
+<img alt="Un brasero devant les nouveaux murs du Donjon" height="720" loading="lazy" src="/assets/inkfall/lighting/close-dungeon.webp?v=3" width="1280"/>
+<img alt="Un pupitre de lecture entre les nouvelles étagères de la Vieille Bibliothèque" height="720" loading="lazy" src="/assets/inkfall/lighting/close-library.webp?v=3" width="1280"/>
+<img alt="La rue de la tour de l'horloge dans la Ville en ruines" height="720" loading="lazy" src="/assets/inkfall/lighting/close-ruined-city.webp?v=3" width="1280"/>
+<img alt="Les nouveaux amas de rochers de la Caverne" height="720" loading="lazy" src="/assets/inkfall/lighting/close-cavern.webp?v=3" width="1280"/>
 </div>
 <p>Le nouveau rendu est aussi optimisé pour le mode Performance, les téléphones plus modestes en profitent donc aussi.</p>
 </div>
@@ -138,8 +138,8 @@
       function show() {
         const name = document.querySelector(`[data-map="${map}"]`).textContent;
         const suffix = view === 'model' ? '-model' : '';
-        after.src = `/assets/inkfall/lighting/${map}${suffix}-after.webp?v=2`;
-        before.src = `/assets/inkfall/lighting/${map}${suffix}-before.webp?v=2`;
+        after.src = `/assets/inkfall/lighting/${map}${suffix}-after.webp?v=3`;
+        before.src = `/assets/inkfall/lighting/${map}${suffix}-before.webp?v=3`;
         const lower = el => el.textContent.toLocaleLowerCase(document.documentElement.lang);
         after.alt = `${name} · ${lower(box.querySelector('.lbl-after'))}`;
         before.alt = `${name} · ${lower(box.querySelector('.lbl-before'))}`;

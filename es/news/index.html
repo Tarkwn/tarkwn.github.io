@@ -80,8 +80,8 @@
 </article>
 <article class="post" id="map-lighting">
 <div class="compare" id="lighting-compare">
-<img alt="La Mazmorra en la próxima actualización" class="after" height="810" src="/assets/inkfall/lighting/dungeon-after.webp?v=2" width="1440"/>
-<img alt="La Mazmorra ahora" class="before" height="810" src="/assets/inkfall/lighting/dungeon-before.webp?v=2" width="1440"/>
+<img alt="La Mazmorra en la próxima actualización" class="after" height="810" src="/assets/inkfall/lighting/dungeon-after.webp?v=3" width="1440"/>
+<img alt="La Mazmorra ahora" class="before" height="810" src="/assets/inkfall/lighting/dungeon-before.webp?v=3" width="1440"/>
 <span class="lbl lbl-before">AHORA</span><span class="lbl lbl-after">PRÓXIMA ACTUALIZACIÓN</span>
 <span class="bar"></span>
 <input aria-label="Arrastra para comparar los mapas ahora y en la próxima actualización" max="100" min="0" type="range" value="50"/>
@@ -103,10 +103,10 @@
 <h2>Mapas reconstruidos con nueva iluminación</h2>
 <p>En la próxima actualización de Inkfall cada mapa se reconstruye: nuevos modelos para muros, estantes, edificios, rocas y hierba, con una nueva iluminación encima, incluida la nueva <a class="more" href="#abandoned-station">Estación Abandonada</a>. Arrastra el control de arriba para comparar y cambia a <b>Primer plano de modelos</b> para ver los nuevos modelos de cerca.</p>
 <div class="gallery">
-<img alt="Un brasero junto a los nuevos muros de la Mazmorra" height="720" loading="lazy" src="/assets/inkfall/lighting/close-dungeon.webp?v=2" width="1280"/>
-<img alt="Un atril de lectura entre los nuevos estantes de la Vieja Biblioteca" height="720" loading="lazy" src="/assets/inkfall/lighting/close-library.webp?v=2" width="1280"/>
-<img alt="La calle de la torre del reloj en la Ciudad en Ruinas" height="720" loading="lazy" src="/assets/inkfall/lighting/close-ruined-city.webp?v=2" width="1280"/>
-<img alt="Los nuevos grupos de rocas de la Caverna" height="720" loading="lazy" src="/assets/inkfall/lighting/close-cavern.webp?v=2" width="1280"/>
+<img alt="Un brasero junto a los nuevos muros de la Mazmorra" height="720" loading="lazy" src="/assets/inkfall/lighting/close-dungeon.webp?v=3" width="1280"/>
+<img alt="Un atril de lectura entre los nuevos estantes de la Vieja Biblioteca" height="720" loading="lazy" src="/assets/inkfall/lighting/close-library.webp?v=3" width="1280"/>
+<img alt="La calle de la torre del reloj en la Ciudad en Ruinas" height="720" loading="lazy" src="/assets/inkfall/lighting/close-ruined-city.webp?v=3" width="1280"/>
+<img alt="Los nuevos grupos de rocas de la Caverna" height="720" loading="lazy" src="/assets/inkfall/lighting/close-cavern.webp?v=3" width="1280"/>
 </div>
 <p>El nuevo aspecto también está ajustado para el modo Rendimiento, así que los móviles más modestos también lo disfrutan.</p>
 </div>
@@ -138,8 +138,8 @@
       function show() {
         const name = document.querySelector(`[data-map="${map}"]`).textContent;
         const suffix = view === 'model' ? '-model' : '';
-        after.src = `/assets/inkfall/lighting/${map}${suffix}-after.webp?v=2`;
-        before.src = `/assets/inkfall/lighting/${map}${suffix}-before.webp?v=2`;
+        after.src = `/assets/inkfall/lighting/${map}${suffix}-after.webp?v=3`;
+        before.src = `/assets/inkfall/lighting/${map}${suffix}-before.webp?v=3`;
         const lower = el => el.textContent.toLocaleLowerCase(document.documentElement.lang);
         after.alt = `${name} · ${lower(box.querySelector('.lbl-after'))}`;
         before.alt = `${name} · ${lower(box.querySelector('.lbl-before'))}`;

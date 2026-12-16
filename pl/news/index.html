@@ -80,8 +80,8 @@
 </article>
 <article class="post" id="map-lighting">
 <div class="compare" id="lighting-compare">
-<img alt="Loch w następnej aktualizacji" class="after" height="810" src="/assets/inkfall/lighting/dungeon-after.webp?v=2" width="1440"/>
-<img alt="Loch teraz" class="before" height="810" src="/assets/inkfall/lighting/dungeon-before.webp?v=2" width="1440"/>
+<img alt="Loch w następnej aktualizacji" class="after" height="810" src="/assets/inkfall/lighting/dungeon-after.webp?v=3" width="1440"/>
+<img alt="Loch teraz" class="before" height="810" src="/assets/inkfall/lighting/dungeon-before.webp?v=3" width="1440"/>
 <span class="lbl lbl-before">TERAZ</span><span class="lbl lbl-after">NASTĘPNA AKTUALIZACJA</span>
 <span class="bar"></span>
 <input aria-label="Przeciągnij, aby porównać mapy teraz i po następnej aktualizacji" max="100" min="0" type="range" value="50"/>
@@ -103,10 +103,10 @@
 <h2>Przebudowane mapy z nowym oświetleniem</h2>
 <p>W następnej aktualizacji Inkfall każda mapa jest przebudowana: nowe modele murów, regałów, budynków, skał i trawy, a do tego nowe oświetlenie — także na nowej <a class="more" href="#abandoned-station">Opuszczonej Stacji</a>. Przeciągnij suwak powyżej, aby porównać, i przełącz na <b>Modele z bliska</b>, aby obejrzeć nowe modele.</p>
 <div class="gallery">
-<img alt="Kosz żarowy przy nowych murach Lochu" height="720" loading="lazy" src="/assets/inkfall/lighting/close-dungeon.webp?v=2" width="1280"/>
-<img alt="Pulpit do czytania między nowymi regałami Starej Biblioteki" height="720" loading="lazy" src="/assets/inkfall/lighting/close-library.webp?v=2" width="1280"/>
-<img alt="Ulica z wieżą zegarową w Zrujnowanym Mieście" height="720" loading="lazy" src="/assets/inkfall/lighting/close-ruined-city.webp?v=2" width="1280"/>
-<img alt="Nowe grupy skał w Jaskini" height="720" loading="lazy" src="/assets/inkfall/lighting/close-cavern.webp?v=2" width="1280"/>
+<img alt="Kosz żarowy przy nowych murach Lochu" height="720" loading="lazy" src="/assets/inkfall/lighting/close-dungeon.webp?v=3" width="1280"/>
+<img alt="Pulpit do czytania między nowymi regałami Starej Biblioteki" height="720" loading="lazy" src="/assets/inkfall/lighting/close-library.webp?v=3" width="1280"/>
+<img alt="Ulica z wieżą zegarową w Zrujnowanym Mieście" height="720" loading="lazy" src="/assets/inkfall/lighting/close-ruined-city.webp?v=3" width="1280"/>
+<img alt="Nowe grupy skał w Jaskini" height="720" loading="lazy" src="/assets/inkfall/lighting/close-cavern.webp?v=3" width="1280"/>
 </div>
 <p>Nowy wygląd jest dostosowany także do trybu wydajności, więc dostaną go też słabsze telefony.</p>
 </div>
@@ -138,8 +138,8 @@
       function show() {
         const name = document.querySelector(`[data-map="${map}"]`).textContent;
         const suffix = view === 'model' ? '-model' : '';
-        after.src = `/assets/inkfall/lighting/${map}${suffix}-after.webp?v=2`;
-        before.src = `/assets/inkfall/lighting/${map}${suffix}-before.webp?v=2`;
+        after.src = `/assets/inkfall/lighting/${map}${suffix}-after.webp?v=3`;
+        before.src = `/assets/inkfall/lighting/${map}${suffix}-before.webp?v=3`;
         const lower = el => el.textContent.toLocaleLowerCase(document.documentElement.lang);
         after.alt = `${name} · ${lower(box.querySelector('.lbl-after'))}`;
         before.alt = `${name} · ${lower(box.querySelector('.lbl-before'))}`;

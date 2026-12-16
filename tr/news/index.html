@@ -80,8 +80,8 @@
 </article>
 <article class="post" id="map-lighting">
 <div class="compare" id="lighting-compare">
-<img alt="Sonraki güncellemede Zindan" class="after" height="810" src="/assets/inkfall/lighting/dungeon-after.webp?v=2" width="1440"/>
-<img alt="Zindan'ın şimdiki hali" class="before" height="810" src="/assets/inkfall/lighting/dungeon-before.webp?v=2" width="1440"/>
+<img alt="Sonraki güncellemede Zindan" class="after" height="810" src="/assets/inkfall/lighting/dungeon-after.webp?v=3" width="1440"/>
+<img alt="Zindan'ın şimdiki hali" class="before" height="810" src="/assets/inkfall/lighting/dungeon-before.webp?v=3" width="1440"/>
 <span class="lbl lbl-before">ŞİMDİ</span><span class="lbl lbl-after">SONRAKİ GÜNCELLEME</span>
 <span class="bar"></span>
 <input aria-label="Haritaların şimdiki ve sonraki güncellemedeki halini karşılaştırmak için kaydır" max="100" min="0" type="range" value="50"/>
@@ -103,10 +103,10 @@
 <h2>Yenilenen haritalar ve yeni ışıklar</h2>
 <p>Sonraki Inkfall güncellemesinde her harita yeniden yapılıyor: duvarlar, raflar, binalar, kayalar ve çimenler için yeni modeller, üstüne de yeni bir ışıklandırma; yeni <a class="more" href="#abandoned-station">Terk Edilmiş İstasyon</a> da dahil. Karşılaştırmak için yukarıdaki çizgiyi kaydır, yeni modelleri yakından görmek için <b>Model yakın planı</b>'na geç.</p>
 <div class="gallery">
-<img alt="Zindan'ın yeni duvarları önünde bir mangal" height="720" loading="lazy" src="/assets/inkfall/lighting/close-dungeon.webp?v=2" width="1280"/>
-<img alt="Eski Kütüphane'nin yeni rafları arasında bir okuma masası" height="720" loading="lazy" src="/assets/inkfall/lighting/close-library.webp?v=2" width="1280"/>
-<img alt="Yıkık Şehir'deki saat kulesi sokağı" height="720" loading="lazy" src="/assets/inkfall/lighting/close-ruined-city.webp?v=2" width="1280"/>
-<img alt="Mağara'daki yeni kaya kümeleri" height="720" loading="lazy" src="/assets/inkfall/lighting/close-cavern.webp?v=2" width="1280"/>
+<img alt="Zindan'ın yeni duvarları önünde bir mangal" height="720" loading="lazy" src="/assets/inkfall/lighting/close-dungeon.webp?v=3" width="1280"/>
+<img alt="Eski Kütüphane'nin yeni rafları arasında bir okuma masası" height="720" loading="lazy" src="/assets/inkfall/lighting/close-library.webp?v=3" width="1280"/>
+<img alt="Yıkık Şehir'deki saat kulesi sokağı" height="720" loading="lazy" src="/assets/inkfall/lighting/close-ruined-city.webp?v=3" width="1280"/>
+<img alt="Mağara'daki yeni kaya kümeleri" height="720" loading="lazy" src="/assets/inkfall/lighting/close-cavern.webp?v=3" width="1280"/>
 </div>
 <p>Yeni görünüm Performans modu için de ayarlandı, yani düşük donanımlı telefonlar da bundan payını alıyor.</p>
 </div>
@@ -138,8 +138,8 @@
       function show() {
         const name = document.querySelector(`[data-map="${map}"]`).textContent;
         const suffix = view === 'model' ? '-model' : '';
-        after.src = `/assets/inkfall/lighting/${map}${suffix}-after.webp?v=2`;
-        before.src = `/assets/inkfall/lighting/${map}${suffix}-before.webp?v=2`;
+        after.src = `/assets/inkfall/lighting/${map}${suffix}-after.webp?v=3`;
+        before.src = `/assets/inkfall/lighting/${map}${suffix}-before.webp?v=3`;
         const lower = el => el.textContent.toLocaleLowerCase(document.documentElement.lang);
         after.alt = `${name} · ${lower(box.querySelector('.lbl-after'))}`;
         before.alt = `${name} · ${lower(box.querySelector('.lbl-before'))}`;
