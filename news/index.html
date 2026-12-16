@@ -11,7 +11,21 @@
 <meta property="og:description" content="What's new in Tarkwn games.">
 <meta property="og:image" content="https://tarkwn.com/assets/inkfall/feature.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/assets/site.css?v=6">
+<link rel="stylesheet" href="/assets/site.css?v=8">
+<!--i18n-->
+<link rel="alternate" hreflang="en" href="https://tarkwn.com/news/">
+<link rel="alternate" hreflang="tr" href="https://tarkwn.com/tr/news/">
+<link rel="alternate" hreflang="de" href="https://tarkwn.com/de/news/">
+<link rel="alternate" hreflang="fr" href="https://tarkwn.com/fr/news/">
+<link rel="alternate" hreflang="es" href="https://tarkwn.com/es/news/">
+<link rel="alternate" hreflang="it" href="https://tarkwn.com/it/news/">
+<link rel="alternate" hreflang="pt-BR" href="https://tarkwn.com/pt-br/news/">
+<link rel="alternate" hreflang="ru" href="https://tarkwn.com/ru/news/">
+<link rel="alternate" hreflang="pl" href="https://tarkwn.com/pl/news/">
+<link rel="alternate" hreflang="id" href="https://tarkwn.com/id/news/">
+<link rel="alternate" hreflang="x-default" href="https://tarkwn.com/news/">
+<script>(function(){try{var c=["tr", "de", "fr", "es", "it", "pt-br", "ru", "pl", "id"],p="news/",s=localStorage.getItem('lang');if(s){if(c.indexOf(s)>=0)location.replace('/'+s+'/'+p+location.hash);return}var l=(navigator.languages||[navigator.language]).map(function(x){return x.toLowerCase()});for(var i=0;i<l.length;i++){var x=l[i];if(x.indexOf('en')===0)return;var m=x==='pt-br'||x.indexOf('pt')===0?'pt-br':x.split('-')[0];if(c.indexOf(m)>=0){location.replace('/'+m+'/'+p+location.hash);return}}}catch(e){}})()</script>
+<!--/i18n-->
 </head>
 <body>
 <header class="top">
@@ -22,6 +36,7 @@
       <a href="/#games">Games</a>
       <a href="/contact/">Contact</a>
     </nav>
+    <!--lang--><select class="lang" aria-label="Language" data-page="news/" onchange="localStorage.setItem('lang',this.value);location.href='/'+(this.value==='en'?'':this.value+'/')+this.dataset.page+location.hash"><option value="en" selected>English</option><option value="tr">Türkçe</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="it">Italiano</option><option value="pt-br">Português (Brasil)</option><option value="ru">Русский</option><option value="pl">Polski</option><option value="id">Bahasa Indonesia</option></select><!--/lang-->
   </div>
 </header>
 
@@ -37,7 +52,7 @@
     <!-- Newest post first. Copy an <article> block to add a new one. -->
 
     <article class="post" id="new-guns">
-      <img class="post-cover" src="/assets/inkfall/guns/grenade-launcher.webp?v=6" alt="The Grenade Launcher blasting a crowd of zombies" width="800" height="450">
+      <img class="post-cover" src="/assets/inkfall/guns/grenade-launcher.webp?v=7" alt="The Grenade Launcher blasting a crowd of zombies" width="800" height="450">
       <div class="post-body">
         <div class="post-meta"><img src="/assets/icon-inkfall.webp" alt=""><span class="tag tag-soon">COMING SOON</span><span>Inkfall · next update</span></div>
         <h2>Three new guns</h2>
@@ -48,9 +63,9 @@
           <li><strong>Grenade Launcher</strong>: explosive rounds that hit a whole area. Evolves with Cluster Bomb, Volley, Incendiary and Big One.</li>
         </ul>
         <div class="gallery">
-          <img src="/assets/inkfall/guns/m4a1.webp?v=6" alt="The M4A1 with Underbarrel and Match Grade" width="800" height="450" loading="lazy">
-          <img src="/assets/inkfall/guns/ppsh.webp?v=6" alt="The PPSh-41 with Spray and Pray and Heavy Shove" width="800" height="450" loading="lazy">
-          <img src="/assets/inkfall/guns/grenade-launcher.webp?v=6" alt="The Grenade Launcher with Volley and Incendiary" width="800" height="450" loading="lazy">
+          <img src="/assets/inkfall/guns/m4a1.webp?v=7" alt="The M4A1 with Underbarrel and Match Grade" width="800" height="450" loading="lazy">
+          <img src="/assets/inkfall/guns/ppsh.webp?v=7" alt="The PPSh-41 with Spray and Pray and Heavy Shove" width="800" height="450" loading="lazy">
+          <img src="/assets/inkfall/guns/grenade-launcher.webp?v=7" alt="The Grenade Launcher with Volley and Incendiary" width="800" height="450" loading="lazy">
         </div>
         <p>The clips show each gun with two of its own evolutions: Underbarrel and Match Grade, Spray and Pray and Heavy Shove, and Volley and Incendiary. Pick them on the weapon select screen once the update is out.</p>
       </div>
@@ -133,8 +148,9 @@
         const suffix = view === 'model' ? '-model' : '';
         after.src = `/assets/inkfall/lighting/${map}${suffix}-after.webp?v=2`;
         before.src = `/assets/inkfall/lighting/${map}${suffix}-before.webp?v=2`;
-        after.alt = `${name} in the next update`;
-        before.alt = `${name} now`;
+        const lower = el => el.textContent.toLocaleLowerCase(document.documentElement.lang);
+        after.alt = `${name} · ${lower(box.querySelector('.lbl-after'))}`;
+        before.alt = `${name} · ${lower(box.querySelector('.lbl-before'))}`;
         caption.textContent = captions[view][map];
         viewButtons.forEach(o => o.setAttribute('aria-pressed', o.dataset.view === view));
         mapButtons.forEach(o => {

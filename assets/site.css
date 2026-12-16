@@ -205,3 +205,8 @@ footer a:hover { color: var(--fg); }
 .logo-tile figcaption a { color: var(--accent); font-weight: 700; text-decoration: none; }
 .map-tabs + .map-tabs { padding-top: 8px; }
 .map-tabs [data-view][aria-pressed="true"] { color: #111; background: #fff; border-color: #fff; }
+.top .nav { margin-left: auto; }
+.lang { margin-left: 18px; background: transparent; color: var(--muted); border: 1px solid var(--line); border-radius: 8px; padding: 5px 6px; font: inherit; font-size: .85rem; cursor: pointer; }
+.lang option { background: #16161b; color: var(--fg); }
+@media (max-width: 560px) { .lang { margin-left: 10px; font-size: .78rem; padding: 4px 2px; max-width: 92px; } }
+@media (max-width: 420px) { .top .brand { font-size: .9rem; letter-spacing: .08em; } .top .nav { gap: 9px; font-size: .78rem; } .lang { margin-left: 8px; max-width: 70px; } }

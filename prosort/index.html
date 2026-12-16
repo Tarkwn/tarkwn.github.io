@@ -12,7 +12,21 @@
 <meta property="og:image" content="https://tarkwn.com/assets/prosort/shot-1.webp">
 <meta property="og:url" content="https://tarkwn.com/prosort/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/assets/site.css?v=6">
+<link rel="stylesheet" href="/assets/site.css?v=8">
+<!--i18n-->
+<link rel="alternate" hreflang="en" href="https://tarkwn.com/prosort/">
+<link rel="alternate" hreflang="tr" href="https://tarkwn.com/tr/prosort/">
+<link rel="alternate" hreflang="de" href="https://tarkwn.com/de/prosort/">
+<link rel="alternate" hreflang="fr" href="https://tarkwn.com/fr/prosort/">
+<link rel="alternate" hreflang="es" href="https://tarkwn.com/es/prosort/">
+<link rel="alternate" hreflang="it" href="https://tarkwn.com/it/prosort/">
+<link rel="alternate" hreflang="pt-BR" href="https://tarkwn.com/pt-br/prosort/">
+<link rel="alternate" hreflang="ru" href="https://tarkwn.com/ru/prosort/">
+<link rel="alternate" hreflang="pl" href="https://tarkwn.com/pl/prosort/">
+<link rel="alternate" hreflang="id" href="https://tarkwn.com/id/prosort/">
+<link rel="alternate" hreflang="x-default" href="https://tarkwn.com/prosort/">
+<script>(function(){try{var c=["tr", "de", "fr", "es", "it", "pt-br", "ru", "pl", "id"],p="prosort/",s=localStorage.getItem('lang');if(s){if(c.indexOf(s)>=0)location.replace('/'+s+'/'+p+location.hash);return}var l=(navigator.languages||[navigator.language]).map(function(x){return x.toLowerCase()});for(var i=0;i<l.length;i++){var x=l[i];if(x.indexOf('en')===0)return;var m=x==='pt-br'||x.indexOf('pt')===0?'pt-br':x.split('-')[0];if(c.indexOf(m)>=0){location.replace('/'+m+'/'+p+location.hash);return}}}catch(e){}})()</script>
+<!--/i18n-->
 </head>
 <body>
 <header class="top">
@@ -23,6 +37,7 @@
       <a href="/#games">Games</a>
       <a href="/contact/">Contact</a>
     </nav>
+    <!--lang--><select class="lang" aria-label="Language" data-page="prosort/" onchange="localStorage.setItem('lang',this.value);location.href='/'+(this.value==='en'?'':this.value+'/')+this.dataset.page+location.hash"><option value="en" selected>English</option><option value="tr">Türkçe</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="it">Italiano</option><option value="pt-br">Português (Brasil)</option><option value="ru">Русский</option><option value="pl">Polski</option><option value="id">Bahasa Indonesia</option></select><!--/lang-->
   </div>
 </header>
 
