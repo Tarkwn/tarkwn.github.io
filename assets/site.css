@@ -89,7 +89,7 @@ section { padding: 48px 0; }
 .news-list { display: grid; gap: 18px; }
 .news-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
 .post { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; scroll-margin-top: 84px; }
-.post-cover { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--line); }
+.post-cover { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--line); }
 .post-body { padding: 22px 24px; }
 .post-meta { display: flex; align-items: center; gap: 10px; font-size: .85rem; color: var(--muted); margin-bottom: 10px; }
 .post-meta img { width: 28px; height: 28px; border-radius: 8px; }
@@ -126,7 +126,7 @@ a.post:hover { border-color: #3d3d47; transform: translateY(-2px); }
 .map-tabs button[aria-pressed="true"] { color: #fff; background: var(--accent); border-color: var(--accent); }
 .map-caption { padding: 10px 24px 0; margin: 0; color: var(--muted); font-size: .95rem; min-height: 2.6em; }
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin: 4px 0 14px; }
-.gallery img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; border: 1px solid var(--line); }
+.gallery img, .gallery video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; border: 1px solid var(--line); }
 
 /* Prose (contact, 404) */
 .prose { max-width: 680px; }
@@ -167,7 +167,7 @@ footer a:hover { color: var(--fg); }
 .lightbox::backdrop { background: rgba(0,0,0,.9); }
 .lightbox[open] { display: flex; align-items: center; justify-content: center; }
 .lightbox figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 10px; cursor: zoom-out; }
-.lightbox img { max-width: 92vw; max-height: 84vh; width: auto; height: auto; border-radius: 10px; }
+.lightbox img, .lightbox video { max-width: 92vw; max-height: 84vh; width: auto; height: auto; border-radius: 10px; }
 .lightbox figcaption { font-size: .9rem; color: #cfcfcf; text-align: center; padding: 0 16px; }
 .lb-close, .lb-nav { position: fixed; background: rgba(255,255,255,.1); color: #fff; border: 0; border-radius: 50%; width: 44px; height: 44px; font-size: 28px; line-height: 1; cursor: pointer; }
 .lb-close:hover, .lb-nav:hover { background: rgba(255,255,255,.22); }

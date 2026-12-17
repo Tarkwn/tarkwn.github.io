@@ -11,7 +11,7 @@
 <meta property="og:description" content="What's new in Tarkwn games.">
 <meta property="og:image" content="https://tarkwn.com/assets/inkfall/feature.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/assets/site.css?v=8">
+<link rel="stylesheet" href="/assets/site.css?v=9">
 <!--i18n-->
 <link rel="alternate" hreflang="en" href="https://tarkwn.com/news/">
 <link rel="alternate" hreflang="tr" href="https://tarkwn.com/tr/news/">
@@ -52,7 +52,7 @@
     <!-- Newest post first. Copy an <article> block to add a new one. -->
 
     <article class="post" id="new-guns">
-      <img class="post-cover" src="/assets/inkfall/guns/guns-reel.webp?v=1" alt="The M4A1, PPSh-41 and Grenade Launcher in turn against a crowd of zombies" width="800" height="450">
+      <video class="post-cover" src="/assets/inkfall/guns/guns-reel.mp4?v=1" poster="/assets/inkfall/guns/guns-reel-poster.jpg?v=1" aria-label="The M4A1, PPSh-41 and Grenade Launcher in turn against a crowd of zombies" width="1280" height="720" autoplay muted loop playsinline preload="auto"></video>
       <div class="post-body">
         <div class="post-meta"><img src="/assets/icon-inkfall.webp" alt=""><span class="tag tag-soon">COMING SOON</span><span>Inkfall · next update</span></div>
         <h2>Three new guns</h2>
@@ -63,9 +63,9 @@
           <li><strong>Grenade Launcher</strong>: explosive rounds that hit a whole area. Evolves with Cluster Bomb, Volley, Incendiary and Big One.</li>
         </ul>
         <div class="gallery">
-          <img src="/assets/inkfall/guns/m4a1.webp?v=7" alt="The M4A1 with Underbarrel and Match Grade" width="800" height="450" loading="lazy">
-          <img src="/assets/inkfall/guns/ppsh.webp?v=7" alt="The PPSh-41 with Spray and Pray and Heavy Shove" width="800" height="450" loading="lazy">
-          <img src="/assets/inkfall/guns/grenade-launcher.webp?v=7" alt="The Grenade Launcher with Volley and Incendiary" width="800" height="450" loading="lazy">
+          <video src="/assets/inkfall/guns/m4a1.mp4?v=1" poster="/assets/inkfall/guns/m4a1-poster.jpg?v=1" aria-label="The M4A1 with Underbarrel and Match Grade" width="1280" height="720" autoplay muted loop playsinline preload="metadata"></video>
+          <video src="/assets/inkfall/guns/ppsh.mp4?v=1" poster="/assets/inkfall/guns/ppsh-poster.jpg?v=1" aria-label="The PPSh-41 with Spray and Pray and Heavy Shove" width="1280" height="720" autoplay muted loop playsinline preload="metadata"></video>
+          <video src="/assets/inkfall/guns/grenade-launcher.mp4?v=1" poster="/assets/inkfall/guns/grenade-launcher-poster.jpg?v=1" aria-label="The Grenade Launcher with Volley and Incendiary" width="1280" height="720" autoplay muted loop playsinline preload="metadata"></video>
         </div>
         <p>The clips show each gun with two of its own evolutions: Underbarrel and Match Grade, Spray and Pray and Heavy Shove, and Volley and Incendiary. Pick them on the weapon select screen once the update is out.</p>
       </div>
@@ -230,17 +230,20 @@
   <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
     <button class="lb-close" type="button" aria-label="Close">&times;</button>
     <button class="lb-nav lb-prev" type="button" aria-label="Previous image">&#8249;</button>
-    <figure><img alt=""><figcaption></figcaption></figure>
+    <figure><img alt=""><video muted loop playsinline autoplay hidden></video><figcaption></figcaption></figure>
     <button class="lb-nav lb-next" type="button" aria-label="Next image">&#8250;</button>
   </dialog>
   <script>
   (() => {
     const dlg = document.getElementById('lightbox');
-    const img = dlg.querySelector('img'), cap = dlg.querySelector('figcaption');
+    const img = dlg.querySelector('img'), vid = dlg.querySelector('video'), cap = dlg.querySelector('figcaption');
     let set = [], i = 0;
-    const show = () => { const s = set[i]; img.src = s.currentSrc || s.src; img.alt = s.alt; cap.textContent = s.alt;
+    const show = () => { const s = set[i], isVid = s.tagName === 'VIDEO', label = s.alt || s.getAttribute('aria-label') || '';
+      img.hidden = isVid; vid.hidden = !isVid;
+      if (isVid) { vid.src = s.currentSrc || s.src; vid.setAttribute('aria-label', label); vid.play().catch(() => {}); } else { vid.pause(); vid.removeAttribute('src'); img.src = s.currentSrc || s.src; img.alt = label; }
+      cap.textContent = label;
       dlg.querySelectorAll('.lb-nav').forEach(b => b.hidden = set.length < 2); };
-    document.querySelectorAll('.post .post-cover, .post .gallery img').forEach(el => {
+    document.querySelectorAll('.post .post-cover, .post .gallery img, .post .gallery video').forEach(el => {
       el.classList.add('zoomable'); el.tabIndex = 0;
       const open = () => { set = [...el.closest('.post').querySelectorAll('.zoomable')]; i = set.indexOf(el); show(); dlg.showModal(); };
       el.addEventListener('click', open);
@@ -251,6 +254,7 @@
     dlg.querySelector('.lb-next').addEventListener('click', e => { e.stopPropagation(); step(1); });
     dlg.querySelector('.lb-close').addEventListener('click', () => dlg.close());
     dlg.addEventListener('click', e => { if (e.target === dlg || e.target === img.parentNode) dlg.close(); });
+    dlg.addEventListener('close', () => { vid.pause(); vid.removeAttribute('src'); });
     dlg.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
   })();
   </script>

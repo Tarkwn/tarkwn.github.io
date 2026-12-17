@@ -12,7 +12,7 @@
 <meta content="Les nouveautés des jeux Tarkwn." property="og:description"/>
 <meta content="https://tarkwn.com/assets/inkfall/feature.jpg" property="og:image"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<link href="/assets/site.css?v=8" rel="stylesheet"/>
+<link href="/assets/site.css?v=9" rel="stylesheet"/>
 <link rel="alternate" hreflang="en" href="https://tarkwn.com/news/">
 <link rel="alternate" hreflang="tr" href="https://tarkwn.com/tr/news/">
 <link rel="alternate" hreflang="de" href="https://tarkwn.com/de/news/">
@@ -46,7 +46,7 @@
 <div class="wrap news-list">
 <!-- Newest post first. Copy an <article> block to add a new one. -->
 <article class="post" id="new-guns">
-<img alt="Le M4A1, la PPSh-41 et le lance-grenades tour à tour face à une foule de zombies" class="post-cover" height="450" src="/assets/inkfall/guns/guns-reel.webp?v=1" width="800"/>
+<video aria-label="Le M4A1, la PPSh-41 et le lance-grenades tour à tour face à une foule de zombies" autoplay="" class="post-cover" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/guns/guns-reel-poster.jpg?v=1" preload="auto" src="/assets/inkfall/guns/guns-reel.mp4?v=1" width="1280"></video>
 <div class="post-body">
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp"/><span class="tag tag-soon">BIENTÔT</span><span>Inkfall · prochaine mise à jour</span></div>
 <h2>Trois nouvelles armes</h2>
@@ -57,9 +57,9 @@
 <li><strong>Lance-grenades</strong> : des projectiles explosifs qui frappent toute une zone. Évolue avec Bombe à fragmentation, Salve, Incendiaire et Obus géant.</li>
 </ul>
 <div class="gallery">
-<img alt="Le M4A1 avec Sous le canon et Munition de précision" height="450" loading="lazy" src="/assets/inkfall/guns/m4a1.webp?v=7" width="800"/>
-<img alt="La PPSh-41 avec Arrosage et Poussée lourde" height="450" loading="lazy" src="/assets/inkfall/guns/ppsh.webp?v=7" width="800"/>
-<img alt="Le lance-grenades avec Salve et Incendiaire" height="450" loading="lazy" src="/assets/inkfall/guns/grenade-launcher.webp?v=7" width="800"/>
+<video aria-label="Le M4A1 avec Sous le canon et Munition de précision" autoplay="" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/guns/m4a1-poster.jpg?v=1" preload="metadata" src="/assets/inkfall/guns/m4a1.mp4?v=1" width="1280"></video>
+<video aria-label="La PPSh-41 avec Arrosage et Poussée lourde" autoplay="" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/guns/ppsh-poster.jpg?v=1" preload="metadata" src="/assets/inkfall/guns/ppsh.mp4?v=1" width="1280"></video>
+<video aria-label="Le lance-grenades avec Salve et Incendiaire" autoplay="" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/guns/grenade-launcher-poster.jpg?v=1" preload="metadata" src="/assets/inkfall/guns/grenade-launcher.mp4?v=1" width="1280"></video>
 </div>
 <p>Les extraits montrent chaque arme avec deux de ses propres évolutions : Sous le canon et Munition de précision, Arrosage et Poussée lourde, Salve et Incendiaire. Choisissez-les sur l'écran de sélection d'arme une fois la mise à jour disponible.</p>
 </div>
@@ -216,17 +216,20 @@
 <dialog aria-label="Visionneuse d'images" class="lightbox" id="lightbox">
 <button aria-label="Fermer" class="lb-close" type="button">×</button>
 <button aria-label="Image précédente" class="lb-nav lb-prev" type="button">‹</button>
-<figure><img alt=""/><figcaption></figcaption></figure>
+<figure><img alt=""/><video autoplay="" hidden="" loop="" muted="" playsinline=""></video><figcaption></figcaption></figure>
 <button aria-label="Image suivante" class="lb-nav lb-next" type="button">›</button>
 </dialog>
 <script>
   (() => {
     const dlg = document.getElementById('lightbox');
-    const img = dlg.querySelector('img'), cap = dlg.querySelector('figcaption');
+    const img = dlg.querySelector('img'), vid = dlg.querySelector('video'), cap = dlg.querySelector('figcaption');
     let set = [], i = 0;
-    const show = () => { const s = set[i]; img.src = s.currentSrc || s.src; img.alt = s.alt; cap.textContent = s.alt;
+    const show = () => { const s = set[i], isVid = s.tagName === 'VIDEO', label = s.alt || s.getAttribute('aria-label') || '';
+      img.hidden = isVid; vid.hidden = !isVid;
+      if (isVid) { vid.src = s.currentSrc || s.src; vid.setAttribute('aria-label', label); vid.play().catch(() => {}); } else { vid.pause(); vid.removeAttribute('src'); img.src = s.currentSrc || s.src; img.alt = label; }
+      cap.textContent = label;
       dlg.querySelectorAll('.lb-nav').forEach(b => b.hidden = set.length < 2); };
-    document.querySelectorAll('.post .post-cover, .post .gallery img').forEach(el => {
+    document.querySelectorAll('.post .post-cover, .post .gallery img, .post .gallery video').forEach(el => {
       el.classList.add('zoomable'); el.tabIndex = 0;
       const open = () => { set = [...el.closest('.post').querySelectorAll('.zoomable')]; i = set.indexOf(el); show(); dlg.showModal(); };
       el.addEventListener('click', open);
@@ -237,6 +240,7 @@
     dlg.querySelector('.lb-next').addEventListener('click', e => { e.stopPropagation(); step(1); });
     dlg.querySelector('.lb-close').addEventListener('click', () => dlg.close());
     dlg.addEventListener('click', e => { if (e.target === dlg || e.target === img.parentNode) dlg.close(); });
+    dlg.addEventListener('close', () => { vid.pause(); vid.removeAttribute('src'); });
     dlg.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
   })();
   </script>
