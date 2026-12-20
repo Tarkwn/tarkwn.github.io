@@ -108,6 +108,8 @@ a.post:hover { border-color: #3d3d47; transform: translateY(-2px); }
 .section-head a:hover { color: var(--fg); }
 
 .tag-soon { color: #ffd27a; background: rgba(255, 196, 80, .14); }
+.tag-big-update { color: var(--bg); background: var(--accent); }
+.post-meta:has(.tag-big-update) { flex-wrap: wrap; row-gap: 6px; }
 
 /* Before/after slider */
 .compare { --split: 50%; position: relative; overflow: hidden; aspect-ratio: 16 / 9; background: #080a0e; border-bottom: 1px solid var(--line); user-select: none; }
