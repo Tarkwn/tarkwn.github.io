@@ -51,43 +51,27 @@
 
     <!-- Newest post first. Copy an <article> block to add a new one. -->
 
-    <article class="post" id="new-guns">
+    <article class="post" id="inkfall-weapons-and-maps">
       <video class="post-cover" src="/assets/inkfall/guns/guns-reel.mp4?v=1" poster="/assets/inkfall/guns/guns-reel-poster.jpg?v=1" aria-label="The M4A1, PPSh-41 and Grenade Launcher in turn against a crowd of zombies" width="1280" height="720" autoplay muted loop playsinline preload="auto"></video>
       <div class="post-body">
-        <div class="post-meta"><img src="/assets/icon-inkfall.webp" alt=""><span class="tag tag-soon">COMING SOON</span><span>Inkfall · next update</span></div>
-        <h2>Three new guns</h2>
-        <p>The next Inkfall update adds three guns to the Weapons mode rack. Each one plays its own way:</p>
+        <div class="post-meta"><img src="/assets/icon-inkfall.webp" alt=""><span class="tag">PATCH NOTES</span><span>Inkfall</span></div>
+        <h2>Three new weapons and rebuilt maps</h2>
+        <h3 id="new-guns" style="scroll-margin-top: 84px">Three new guns</h3>
+        <p>Three weapons join the Weapons mode rack, each with its own play style and evolutions.</p>
         <ul>
           <li><strong>M4A1</strong>: a versatile rifle with mid-range precision. Evolves with Underbarrel, Match Grade and Sustained Fire.</li>
           <li><strong>PPSh-41</strong>: a 71-round drum for suppressive fire. Evolves with Spray and Pray, Bottomless Drum and Heavy Shove.</li>
           <li><strong>Grenade Launcher</strong>: explosive rounds that hit a whole area. Evolves with Cluster Bomb, Volley, Incendiary and Big One.</li>
         </ul>
-        <p>The clips show each gun with two of its own evolutions: Underbarrel and Match Grade, Spray and Pray and Heavy Shove, and Volley and Incendiary. Pick them on the weapon select screen once the update is out.</p>
+        <h3 id="map-lighting" style="scroll-margin-top: 84px">Rebuilt maps with new lighting</h3>
+        <p>All five existing maps have been rebuilt with new scenery and lighting. Use the slider to compare before and after.</p>
       </div>
-    </article>
-
-    <article class="post" id="abandoned-station">
-      <img class="post-cover" src="/assets/inkfall/lighting/close-station-train.webp" alt="A rusted locomotive lying off its rails in the Abandoned Station" width="1280" height="720">
-      <div class="post-body">
-        <div class="post-meta"><img src="/assets/icon-inkfall.webp" alt=""><span class="tag tag-soon">COMING SOON</span><span>Inkfall · next update</span></div>
-        <h2>New map: The Abandoned Station</h2>
-        <p><i>A derailed train and an empty platform at the end of the line.</i></p>
-        <p>The next update adds a sixth map to Inkfall. A rusted locomotive lies off its rails, the platform roof is caving in and broken signals lean over the tracks. Lantern light catches the rusty metal, and the horde comes out of the dark between the wagons.</p>
-        <div class="gallery">
-          <img src="/assets/inkfall/lighting/station-cover.webp" alt="The Abandoned Station seen from the game camera" width="1280" height="720" loading="lazy">
-          <img src="/assets/inkfall/lighting/close-station-platform.webp" alt="The broken platform and a fallen signal" width="1280" height="720" loading="lazy">
-        </div>
-        <p>It is a tougher map than the others, and it pays you back with extra XP.</p>
-      </div>
-    </article>
-
-    <article class="post" id="map-lighting">
       <div class="compare" id="lighting-compare">
-        <img class="after" src="/assets/inkfall/lighting/dungeon-after.webp?v=3" alt="The Dungeon in the next update" width="1440" height="810">
-        <img class="before" src="/assets/inkfall/lighting/dungeon-before.webp?v=3" alt="The Dungeon now" width="1440" height="810">
-        <span class="lbl lbl-before">NOW</span><span class="lbl lbl-after">NEXT UPDATE</span>
+        <img class="after" src="/assets/inkfall/lighting/dungeon-after.webp?v=3" alt="The Dungeon after the update" width="1440" height="810">
+        <img class="before" src="/assets/inkfall/lighting/dungeon-before.webp?v=3" alt="The Dungeon before the update" width="1440" height="810">
+        <span class="lbl lbl-before">BEFORE</span><span class="lbl lbl-after">AFTER</span>
         <span class="bar"></span>
-        <input type="range" min="0" max="100" value="50" aria-label="Drag to compare the maps now and in the next update">
+        <input type="range" min="0" max="100" value="50" aria-label="Drag to compare the maps before and after the update">
       </div>
       <div class="map-tabs" role="group" aria-label="View">
         <button type="button" data-view="wide" aria-pressed="true">Whole map</button>
@@ -102,9 +86,6 @@
       </div>
       <p class="map-caption" id="lighting-caption" aria-live="polite"></p>
       <div class="post-body">
-        <div class="post-meta"><img src="/assets/icon-inkfall.webp" alt=""><span class="tag tag-soon">COMING SOON</span><span>Inkfall · next update</span></div>
-        <h2>Rebuilt maps with new lighting</h2>
-        <p>In the next Inkfall update every map is rebuilt: new models for the walls, shelves, buildings, rocks and grass, and a lighting pass on top, including the new <a class="more" href="#abandoned-station">Abandoned Station</a>. Drag the slider above to compare, and switch to <b>Model close-up</b> to see the new models up close.</p>
         <div class="gallery">
           <img src="/assets/inkfall/lighting/close-dungeon.webp?v=3" alt="A brazier against the new Dungeon walls" width="1280" height="720" loading="lazy">
           <img src="/assets/inkfall/lighting/close-library.webp?v=3" alt="A reading desk between the new Old Library shelves" width="1280" height="720" loading="lazy">
@@ -163,6 +144,21 @@
       show();
     })();
     </script>
+
+    <article class="post" id="abandoned-station">
+      <img class="post-cover" src="/assets/inkfall/lighting/close-station-train.webp" alt="A rusted locomotive lying off its rails in the Abandoned Station" width="1280" height="720">
+      <div class="post-body">
+        <div class="post-meta"><img src="/assets/icon-inkfall.webp" alt=""><span class="tag tag-soon">COMING SOON</span><span>Inkfall · next update</span></div>
+        <h2>New map: The Abandoned Station</h2>
+        <p><i>A derailed train and an empty platform at the end of the line.</i></p>
+        <p>The next update adds a sixth map to Inkfall. A rusted locomotive lies off its rails, the platform roof is caving in and broken signals lean over the tracks. Lantern light catches the rusty metal, and the horde comes out of the dark between the wagons.</p>
+        <div class="gallery">
+          <img src="/assets/inkfall/lighting/station-cover.webp" alt="The Abandoned Station seen from the game camera" width="1280" height="720" loading="lazy">
+          <img src="/assets/inkfall/lighting/close-station-platform.webp" alt="The broken platform and a fallen signal" width="1280" height="720" loading="lazy">
+        </div>
+        <p>It is a tougher map than the others, and it pays you back with extra XP.</p>
+      </div>
+    </article>
 
 
     <article class="post" id="blood-moon">
