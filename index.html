@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://tarkwn.com/assets/inkfall/game-cover.png">
 <meta property="og:url" content="https://tarkwn.com/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/assets/site.css?v=10">
+<link rel="stylesheet" href="/assets/site.css?v=20">
 <!--i18n-->
 <link rel="alternate" hreflang="en" href="https://tarkwn.com/">
 <link rel="alternate" hreflang="tr" href="https://tarkwn.com/tr/">
@@ -42,10 +42,42 @@
 </header>
 
 <main>
-  <section id="news" class="news-top">
+  <section id="upcoming-updates" class="news-top" aria-labelledby="upcoming-title">
+    <div class="wrap">
+      <h1 class="section-title news-title" id="upcoming-title">Upcoming updates</h1>
+      <div class="news-grid">
+        <a class="post" href="/news/#inkfall-new-zombies">
+          <video class="post-cover" src="/assets/inkfall/zombies/zombies-reel-en.mp4?v=4" poster="/assets/inkfall/zombies/zombies-reel-poster-en.jpg?v=4" aria-label="The Ironhead, the Retcher and the Blister during an Inkfall run" width="1280" height="720" autoplay muted loop playsinline preload="metadata"></video>
+          <div class="post-body">
+            <div class="post-meta"><span class="tag tag-soon">COMING SOON</span><span>Next update</span></div>
+            <h3>New zombies join the horde</h3>
+            <p>In the next update the Retcher and the Blister join the Inkfall horde, and the armored zombie, the Ironhead, gets a new look.</p>
+          </div>
+        </a>
+        <a class="post" href="/news/#abandoned-station">
+          <video class="post-cover" src="/assets/inkfall/maps/station.mp4?v=1" poster="/assets/inkfall/maps/station-poster.jpg?v=1" aria-label="A slow flight over the Abandoned Station" width="1280" height="720" autoplay muted loop playsinline preload="metadata"></video>
+          <div class="post-body">
+            <div class="post-meta"><span class="tag tag-soon">COMING SOON</span><span>Next update</span></div>
+            <h3>New map: The Abandoned Station</h3>
+            <p>A derailed train and an empty platform at the end of the line.</p>
+          </div>
+        </a>
+        <a class="post" href="/news/#broken-observatory">
+          <video class="post-cover" src="/assets/inkfall/maps/observatory.mp4?v=1" poster="/assets/inkfall/maps/observatory-poster.jpg?v=1" aria-label="A slow flight over the Broken Observatory" width="1280" height="720" autoplay muted loop playsinline preload="metadata"></video>
+          <div class="post-body">
+            <div class="post-meta"><span class="tag tag-soon">COMING SOON</span><span>Next update</span></div>
+            <h3>New map: The Broken Observatory</h3>
+            <p>A ruined observatory high above the clouds.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
     <div class="wrap">
       <div class="section-head">
-        <h1 class="section-title news-title">What's new</h1>
+        <h2 class="section-title">What's new</h2>
         <a href="/news/">All news →</a>
       </div>
       <a class="post post-lead" href="/news/#inkfall-weapons-and-maps">
@@ -66,14 +98,6 @@
             <p>Fixes for challenge progress and clearer descriptions and hints.</p>
           </div>
         </a>
-        <a class="post" href="/news/#abandoned-station">
-          <img class="post-cover" src="/assets/inkfall/lighting/close-station-train.webp" alt="" width="1280" height="720" loading="lazy">
-          <div class="post-body">
-            <div class="post-meta"><span class="tag tag-soon">COMING SOON</span><span>Next update</span></div>
-            <h3>New map: The Abandoned Station</h3>
-            <p>A derailed train and an empty platform at the end of the line.</p>
-          </div>
-        </a>
         <a class="post" href="/news/#blood-moon">
           <img class="post-cover" src="/assets/inkfall/blood-moon-moonlit-pass.webp?v=2" alt="" width="2560" height="1440" loading="lazy">
           <div class="post-body">
@@ -86,6 +110,7 @@
       </div>
     </div>
   </section>
+
 
 
   <div class="wrap hero">
