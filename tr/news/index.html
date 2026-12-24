@@ -12,7 +12,7 @@
 <meta content="Tarkwn oyunlarındaki yenilikler." property="og:description"/>
 <meta content="https://tarkwn.com/assets/inkfall/feature.jpg" property="og:image"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<link href="/assets/site.css?v=20" rel="stylesheet"/>
+<link href="/assets/site.css?v=22" rel="stylesheet"/>
 <link rel="alternate" hreflang="en" href="https://tarkwn.com/news/">
 <link rel="alternate" hreflang="tr" href="https://tarkwn.com/tr/news/">
 <link rel="alternate" hreflang="de" href="https://tarkwn.com/de/news/">
@@ -43,48 +43,61 @@
 <h1>Yenilikler</h1>
 <p class="lead">Oyunlarımızdaki güncellemeler, etkinlikler ve yeni içerikler.</p>
 </div>
-<section aria-labelledby="upcoming-title" class="news-upcoming" id="upcoming-updates">
-<div class="wrap">
-<h2 class="section-title" id="upcoming-title">Yaklaşan güncellemeler</h2>
-<div class="news-list">
-<article class="post" id="inkfall-new-zombies">
+<div class="wrap news-list">
+<!-- Newest post first. Copy an <article> block to add a new one. -->
+<article class="post" id="inkfall-0-6-0">
 <video aria-label="Inkfall oynanışı sırasında Miğferli, Kusmuk ve Çıban" autoplay="" class="post-cover" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/zombies/zombies-reel-poster-tr.jpg?v=5" preload="metadata" src="/assets/inkfall/zombies/zombies-reel-tr.mp4?v=5" width="1280"></video>
 <div class="post-body">
-<div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp"/><span class="tag tag-soon">YAKINDA</span><span>Inkfall · sonraki güncelleme</span></div>
-<h3>Sürüye yeni zombiler katılıyor</h3>
-<p>Sonraki güncellemede Kusmuk ve Çıban, Inkfall sürüsüne katılıyor. Zırhlı zombi Miğferli’nin görünümü de yenileniyor.</p>
+<div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp"/><span class="tag tag-big-update">BÜYÜK GÜNCELLEME</span><span class="tag">YAMA NOTLARI</span><span>Inkfall 0.6.0</span><time datetime="2026-12-24">24 Aralık 2026</time></div>
+<h2>İki yeni harita, iki yeni zombi</h2>
+<p>Terk Edilmiş İstasyon ve Kırık Rasathane kapılarını açıyor, Kusmuk ve Çıban sürüye katılıyor. Günlük ödül ve ikinci yetenek ağacı da bu sürümle geliyor.</p>
+<h3 id="new-maps" style="scroll-margin-top: 84px">İki yeni harita</h3>
+<div class="gallery gallery-wide">
+<video aria-label="Terk Edilmiş İstasyon’un üzerinde yavaş bir tur" autoplay="" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/maps/station-poster.jpg?v=1" preload="metadata" src="/assets/inkfall/maps/station.mp4?v=1" width="1280"></video>
+<video aria-label="Kırık Rasathane’nin üzerinde yavaş bir tur" autoplay="" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/maps/observatory-poster.jpg?v=1" preload="metadata" src="/assets/inkfall/maps/observatory.mp4?v=1" width="1280"></video>
+</div>
 <ul>
-<li><strong>Kusmuk</strong> dört ayak üzerinde ilerler ve uzaktan asit tükürür.</li>
-<li><strong>Çıban</strong> oyunculara doğru koşar, yaklaşınca şişer ve patlar.</li>
-<li>Zırhlı zombi <strong>Miğferli</strong> artık üç farklı miğferden birini takıyor, böylece onu kalabalıkta kolayca seçebilirsin.</li>
+<li id="abandoned-station" style="scroll-margin-top: 84px"><strong>Terk Edilmiş İstasyon</strong>: raydan çıkmış bir tren ve bomboş bir peron. Her 3 dakikada bir tren düdüğü çalar ve düşmanlar 30 saniye boyunca daha hızlı koşar.</li>
+<li id="broken-observatory" style="scroll-margin-top: 84px"><strong>Kırık Rasathane</strong>: uzun geçitleri olan yıkık bir çatı. Her 90 saniyede bir sis yükselir, görüşün daralır ve sisle birlikte Çıbanlar gelir.</li>
+<li>Her haritanın kendine ait 3 mücadelesi var ve ikisi de önceki bütün haritalardan daha çok XP veriyor.</li>
+<li>Yeni Kanlı Ay ustalıkları: sonuna kadar dayan, 3 tren akınını ya da sisi hasar almadan atlat; 1.000 altın ve hareketli bir dış hat kazan.</li>
+<li>İstasyon’u açmak için Yıkık Şehir’de, Rasathane’yi açmak için İstasyon’da bir yıldız kazan. İkisi de tek başına ya da co-op oynanabiliyor.</li>
 </ul>
+<h3 id="inkfall-new-zombies" style="scroll-margin-top: 84px">Sürüdeki yeni yüzler</h3>
+<ul>
+<li><strong>Kusmuk</strong> 4. dakikadan itibaren uzun kollarının üzerinde sürünür ve asidi koştuğun yerin biraz önüne atar. Kaçmak için yerdeki gölgeye bak ve yön değiştir.</li>
+<li><strong>Çıban</strong> 5. dakikadan itibaren sana doğru koşar, şişer ve patlar. Patlamadan önce vur ya da kırmızı dairenin dışına çık.</li>
+<li>Zırhlı zombi <strong>Miğferli</strong> artık üç farklı miğferden birini takıyor, böylece onu kalabalıkta kolayca seçebilirsin.</li>
+<li>Çağırıcı boss mesafesini daha iyi koruyor ve daha sık zombi çağırıyor.</li>
+</ul>
+<h3>Günlük ödül</h3>
+<p>Her gün ana menüdeki hediye düğmesine dokun, jeton ya da altın topla. 7. gün ikisini birden verir, gün kaçırmak ilerlemeni sıfırlamaz.</p>
+<h3>İkinci yetenek ağacı</h3>
+<ul>
+<li>Altın ve XP’den hasar, savunma ve takım desteğine uzanan 5 yeni yol ve 100 yetenek.</li>
+<li>Her yolun kendi Anahtarı ve merkezinde güçlü bir Kadim Mührü var.</li>
+<li>Mühürler artık altın fiyatının yanında 10 jeton da istiyor. Sahip olduğun mühürler sende kalıyor.</li>
+<li>Ağacı sıfırlamak, altınınla birlikte mühürlere ödediğin jetonları da geri veriyor.</li>
+</ul>
+<h3>Ses</h3>
+<ul>
+<li>Ateş, Buz, Zehir ve Şimşek’in artık kendi sesleri var.</li>
+<li>Son tren, yükselen sis, can toplama, sandıklar, evrimler, seviye atlama ve hasar alma için yeni sesler.</li>
+<li>Ana menünün artık kendi müziği var. Oyunun sesini kapatmadan Ayarlar’dan kapatabilirsin.</li>
+</ul>
+<h3>Diğer değişiklikler ve düzeltmeler</h3>
+<ul>
+<li>Sürü, harita, fener ve boss uyarıları artık ekranın üstünden inen ince şeritler, dövüşün önünü kapatmıyor.</li>
+<li>Yeni Karakter Gölgeleri ayarı: Detaylı, Basit ya da Kapalı.</li>
+<li>Oyun telefonunda yavaş çalışırsa kısa bir ipucu seni Performans Modu’na yönlendiriyor.</li>
+<li>Yörünge evrimleri artık yalnızca Ateş için çıkıyor. Buz, Zehir ve Şimşek için şimdilik çıkmıyor.</li>
+<li>Kart seçimini atlayan seviye atlamalar düzeltildi. Sunulacak özellik kalmadığında artık normal kart seçimi geliyor.</li>
+<li>İlerlemeni her zaman doğru saymayan bazı mücadeleler ve görevler düzeltildi.</li>
+<li>Oyun yüklendikten sonraki ilk açılışta kış temalı menü arka planının görünmemesi düzeltildi.</li>
+</ul>
+<a class="more" href="https://play.google.com/store/apps/details?id=com.tarkwn.Inkfall">Google Play'de güncelle →</a>
 </div>
 </article>
-<article class="post" id="abandoned-station">
-<video aria-label="Terk Edilmiş İstasyon’un üzerinde yavaş bir tur" autoplay="" class="post-cover" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/maps/station-poster.jpg?v=1" preload="metadata" src="/assets/inkfall/maps/station.mp4?v=1" width="1280"></video>
-<div class="post-body">
-<div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp"/><span class="tag tag-soon">YAKINDA</span><span>Inkfall · sonraki güncelleme</span></div>
-<h3>Yeni harita: Terk Edilmiş İstasyon</h3>
-<p><i>Hattın sonunda raydan çıkmış bir tren ve bomboş bir peron.</i></p>
-<p>Sonraki güncelleme Inkfall'a altıncı bir harita ekliyor. Paslı bir lokomotif raylardan çıkmış, peron çatısı çökmek üzere ve kırık sinyaller rayların üzerine eğilmiş. Fener ışığı paslı metale vuruyor, sürü de vagonların arasındaki karanlıktan çıkıyor.</p>
-</div>
-</article>
-<article class="post" id="broken-observatory">
-<video aria-label="Kırık Rasathane’nin üzerinde yavaş bir tur" autoplay="" class="post-cover" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/maps/observatory-poster.jpg?v=1" preload="metadata" src="/assets/inkfall/maps/observatory.mp4?v=1" width="1280"></video>
-<div class="post-body">
-<div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp"/><span class="tag tag-soon">YAKINDA</span><span>Inkfall · sonraki güncelleme</span></div>
-<h3>Yeni harita: Kırık Rasathane</h3>
-<p><i>Bulutların üzerinde, yıkık bir rasathane.</i></p>
-<p>Sonraki güncelleme Inkfall’a yedinci bir harita da ekliyor: yıkık bir rasathanenin ay ışığı vuran çatısı. Devrilmiş bir teleskobun, dev bir saatin dönen dişlilerinin, bir gezegen maketinin ve ay ışığını yansıtan aynaların yanından geçiyorsun.</p>
-<p>Yükselen Sis’e dikkat et. Belirli aralıklarla çatıyı kaplıyor, görüş mesafeni kısaltıyor ve yanında patlayan zombileri, yani Çıbanları getiriyor.</p>
-</div>
-</article>
-</div>
-</div>
-</section>
-<div class="wrap news-list">
-<h2 class="section-title" style="margin-bottom:4px">Yayınlanan güncellemeler</h2>
-<!-- Newest post first. Copy an <article> block to add a new one. -->
 <article class="post" id="inkfall-0-5-2">
 <div class="post-body">
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp"/><span class="tag">YAMA NOTLARI</span><time datetime="2026-12-19">19 Aralık 2026</time></div>
