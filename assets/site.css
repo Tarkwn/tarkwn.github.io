@@ -214,3 +214,33 @@ footer a:hover { color: var(--fg); }
 .lang option { background: #16161b; color: var(--fg); }
 @media (max-width: 560px) { .lang { margin-left: 10px; font-size: .78rem; padding: 4px 2px; max-width: 92px; } }
 @media (max-width: 420px) { .top .brand { font-size: .9rem; letter-spacing: .08em; } .top .nav { gap: 9px; font-size: .78rem; } .lang { margin-left: 8px; max-width: 70px; } }
+
+/* Support tickets */
+.ticket { margin: 28px 0; padding: 24px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.ticket[hidden], .ticket [hidden] { display: none; }
+.ticket fieldset { border: 0; margin: 0 0 22px; padding: 0; min-width: 0; }
+.ticket legend, .tk-field label { display: block; padding: 0; margin-bottom: 8px; font-weight: 700; font-size: .95rem; }
+.tk-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.tk-chip { position: relative; cursor: pointer; }
+.tk-chip input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.tk-chip span { display: block; padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: .92rem; font-weight: 600; }
+.tk-chip:hover span { color: var(--fg); }
+.tk-chip input:checked + span { background: var(--accent); border-color: var(--accent); color: #fff; }
+.tk-chip input:focus-visible + span { outline: 2px solid var(--fg); outline-offset: 2px; }
+.tk-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); column-gap: 16px; }
+.tk-field { margin-bottom: 20px; min-width: 0; }
+.tk-field input, .tk-field textarea { display: block; width: 100%; padding: 12px 14px; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 12px; font: inherit; }
+.tk-field textarea { resize: vertical; min-height: 130px; }
+.tk-field input:focus, .tk-field textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+.tk-field ::placeholder { color: #85838c; opacity: 1; }
+.ticket .tk-hint { margin: 8px 0 0; font-size: .85rem; }
+.ticket .tk-error { margin: 16px 0 0; padding: 12px 14px; border-radius: 12px; background: var(--accent-soft); color: var(--fg); }
+.ticket .btn { margin-top: 20px; font-family: inherit; cursor: pointer; }
+.ticket .btn-primary { border: 0; }
+.ticket .btn-ghost { background: transparent; }
+.ticket .btn:disabled { opacity: .6; cursor: default; }
+.tk-trap { position: absolute; left: -9999px; }
+.tk-done { text-align: center; outline: none; }
+.tk-done h2 { margin: 0 0 12px; }
+.tk-done p { margin: 0; }
+.tk-number { margin: 4px 0 14px; font-size: 2.4rem; font-weight: 800; letter-spacing: .02em; }

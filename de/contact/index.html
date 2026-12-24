@@ -8,7 +8,7 @@
 <meta content="Kontaktiere Tarkwn für Support, Feedback oder geschäftliche Fragen." name="description"/>
 <link href="https://tarkwn.com/de/contact/" rel="canonical"/>
 <link href="/assets/favicon.png" rel="icon"/>
-<link href="/assets/site.css?v=20" rel="stylesheet"/>
+<link href="/assets/site.css?v=21" rel="stylesheet"/>
 <link rel="alternate" hreflang="en" href="https://tarkwn.com/contact/">
 <link rel="alternate" hreflang="tr" href="https://tarkwn.com/tr/contact/">
 <link rel="alternate" hreflang="de" href="https://tarkwn.com/de/contact/">
@@ -37,10 +37,61 @@
 <div class="wrap hero prose">
 <p class="eyebrow">Kontakt</p>
 <h1>Schreib uns</h1>
-<p>Einen Fehler gefunden, eine Idee oder Hilfe bei einem Kauf nötig? Schick eine E-Mail mit dem Namen des Spiels und deinem Gerätemodell.</p>
-<div class="btn-row">
-<a class="btn btn-primary" href="mailto:support@tarkwn.com">support@tarkwn.com</a>
+<p>Fehler gefunden, eine Idee oder Hilfe bei einem Kauf nötig? Füll das Formular aus und du bekommst eine Ticketnummer. Wir antworten per E-Mail.</p>
+<form class="ticket" data-endpoint="https://script.google.com/macros/s/AKfycbwHHXWNQ04x8iFk-0ZJ1NK7Pr9uazd5PWgfUPs2L3MLIoGDMzDtrcIfvZ3-OchnEZs4/exec" id="ticket-form">
+<fieldset>
+<legend>Welches Spiel?</legend>
+<div class="tk-chips">
+<label class="tk-chip"><input name="game" required="" type="radio" value="Inkfall"/><span>Inkfall</span></label>
+<label class="tk-chip"><input name="game" required="" type="radio" value="Pro Sort"/><span>Pro Sort</span></label>
+<label class="tk-chip"><input name="game" required="" type="radio" value="Weft"/><span>Weft</span></label>
+<label class="tk-chip"><input name="game" required="" type="radio" value="Zigline"/><span>Zigline</span></label>
+<label class="tk-chip"><input name="game" required="" type="radio" value="Other"/><span>Sonstiges</span></label>
 </div>
+</fieldset>
+<fieldset>
+<legend>Worum geht es?</legend>
+<div class="tk-chips">
+<label class="tk-chip"><input name="topic" required="" type="radio" value="bug"/><span>Fehler oder Absturz</span></label>
+<label class="tk-chip"><input name="topic" required="" type="radio" value="purchase"/><span>Kauf</span></label>
+<label class="tk-chip"><input name="topic" required="" type="radio" value="progress"/><span>Verlorener Fortschritt</span></label>
+<label class="tk-chip"><input name="topic" required="" type="radio" value="idea"/><span>Idee oder Feedback</span></label>
+<label class="tk-chip"><input name="topic" required="" type="radio" value="other"/><span>Sonstiges</span></label>
+</div>
+</fieldset>
+<div class="tk-field tk-order" hidden="">
+<label for="tk-order">Google-Play-Bestellnummer (optional)</label>
+<input aria-describedby="tk-order-hint" autocomplete="off" id="tk-order" maxlength="60" name="order" placeholder="GPA.0000-0000-0000-00000" type="text"/>
+<p class="tk-hint" id="tk-order-hint">Sie beginnt mit GPA und steht in der Quittungs-E-Mail von Google Play.</p>
+</div>
+<div class="tk-row">
+<div class="tk-field">
+<label for="tk-email">Deine E-Mail-Adresse</label>
+<input autocomplete="email" id="tk-email" maxlength="254" name="email" required="" type="email"/>
+</div>
+<div class="tk-field">
+<label for="tk-device"><span>Handymodell</span> <span class="tk-optional">(optional)</span></label>
+<input autocomplete="off" id="tk-device" maxlength="80" name="device" type="text"/>
+</div>
+</div>
+<div class="tk-field">
+<label for="tk-message">Deine Nachricht</label>
+<textarea id="tk-message" maxlength="4000" minlength="10" name="message" placeholder="Was ist passiert und wann?" required="" rows="6"></textarea>
+</div>
+<div aria-hidden="true" class="tk-trap"><input autocomplete="off" name="website" tabindex="-1" type="text"/></div>
+<p class="tk-hint">Sende nie Passwörter oder Kartendaten. Wir speichern dein Ticket in Google Tabellen und nutzen deine E-Mail-Adresse nur für die Antwort.</p>
+<p class="tk-error" data-error="failed" hidden="" role="alert">Dein Ticket konnte nicht gesendet werden. Versuch es noch einmal oder schreib an <a href="mailto:support@tarkwn.com">support@tarkwn.com</a>.</p>
+<p class="tk-error" data-error="busy" hidden="" role="alert">Gerade wurden zu viele Tickets gesendet. Versuch es in einer Stunde noch einmal oder schreib an <a href="mailto:support@tarkwn.com">support@tarkwn.com</a>.</p>
+<button class="btn btn-primary tk-send" data-sending="…" type="submit">Ticket senden</button>
+</form>
+<div class="ticket tk-done" hidden="" id="ticket-done" role="status" tabindex="-1">
+<h2>Ticket erhalten</h2>
+<p>Deine Ticketnummer</p>
+<div class="tk-number"></div>
+<p class="tk-mailed">Wir haben sie dir auch per E-Mail geschickt. Falls du sie nicht findest, sieh im Spam-Ordner nach.</p>
+<button class="btn btn-ghost" id="ticket-again" type="button">Weiteres Ticket schreiben</button>
+</div>
+<p>Lieber per E-Mail? Schreib an <a href="mailto:support@tarkwn.com">support@tarkwn.com</a>.</p>
 <p style="margin-top:28px">Datenschutzerklärungen: <a href="/inkfall-privacy/">Inkfall</a> · <a href="/prosort-privacy/">Pro Sort</a> · <a href="/weft-privacy/">Weft</a> · <a href="/zigline-privacy/">Zigline</a></p>
 <p>Sollen deine Daten gelöscht werden? Siehe <a href="/de/delete-data/">Deine Daten löschen</a>. Du schreibst über unsere Spiele? Logos und Screenshots findest du im <a href="/de/press/">Pressekit</a>.</p>
 </div>
@@ -59,6 +110,7 @@
 <div>© 2026 Tarkwn</div>
 </div>
 </footer>
+<script src="/assets/support.js?v=3"></script>
 <!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "3d07dcf5b8f9496196541973a854a213"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

@@ -8,7 +8,7 @@
 <meta content="Destek, geri bildirim ya da iş soruları için Tarkwn ile iletişime geç." name="description"/>
 <link href="https://tarkwn.com/tr/contact/" rel="canonical"/>
 <link href="/assets/favicon.png" rel="icon"/>
-<link href="/assets/site.css?v=20" rel="stylesheet"/>
+<link href="/assets/site.css?v=21" rel="stylesheet"/>
 <link rel="alternate" hreflang="en" href="https://tarkwn.com/contact/">
 <link rel="alternate" hreflang="tr" href="https://tarkwn.com/tr/contact/">
 <link rel="alternate" hreflang="de" href="https://tarkwn.com/de/contact/">
@@ -37,10 +37,61 @@
 <div class="wrap hero prose">
 <p class="eyebrow">İletişim</p>
 <h1>Bize ulaş</h1>
-<p>Bir hata mı buldun, bir fikrin mi var ya da bir satın alımla ilgili yardım mı lazım? Oyunun adını ve cihaz modelini yazarak bir e-posta gönder.</p>
-<div class="btn-row">
-<a class="btn btn-primary" href="mailto:support@tarkwn.com">support@tarkwn.com</a>
+<p>Hata mı buldun, bir fikrin mi var ya da satın almada yardıma mı ihtiyacın var? Formu doldur, bilet numaran hemen çıksın. E-postayla yanıt veriyoruz.</p>
+<form class="ticket" data-endpoint="https://script.google.com/macros/s/AKfycbwHHXWNQ04x8iFk-0ZJ1NK7Pr9uazd5PWgfUPs2L3MLIoGDMzDtrcIfvZ3-OchnEZs4/exec" id="ticket-form">
+<fieldset>
+<legend>Hangi oyun?</legend>
+<div class="tk-chips">
+<label class="tk-chip"><input name="game" required="" type="radio" value="Inkfall"/><span>Inkfall</span></label>
+<label class="tk-chip"><input name="game" required="" type="radio" value="Pro Sort"/><span>Pro Sort</span></label>
+<label class="tk-chip"><input name="game" required="" type="radio" value="Weft"/><span>Weft</span></label>
+<label class="tk-chip"><input name="game" required="" type="radio" value="Zigline"/><span>Zigline</span></label>
+<label class="tk-chip"><input name="game" required="" type="radio" value="Other"/><span>Diğer</span></label>
 </div>
+</fieldset>
+<fieldset>
+<legend>Konu ne?</legend>
+<div class="tk-chips">
+<label class="tk-chip"><input name="topic" required="" type="radio" value="bug"/><span>Hata ya da çökme</span></label>
+<label class="tk-chip"><input name="topic" required="" type="radio" value="purchase"/><span>Satın alma</span></label>
+<label class="tk-chip"><input name="topic" required="" type="radio" value="progress"/><span>Kayıp ilerleme</span></label>
+<label class="tk-chip"><input name="topic" required="" type="radio" value="idea"/><span>Öneri ya da görüş</span></label>
+<label class="tk-chip"><input name="topic" required="" type="radio" value="other"/><span>Diğer</span></label>
+</div>
+</fieldset>
+<div class="tk-field tk-order" hidden="">
+<label for="tk-order">Google Play sipariş numarası (isteğe bağlı)</label>
+<input aria-describedby="tk-order-hint" autocomplete="off" id="tk-order" maxlength="60" name="order" placeholder="GPA.0000-0000-0000-00000" type="text"/>
+<p class="tk-hint" id="tk-order-hint">GPA ile başlar, Google Play’in gönderdiği makbuz e-postasında yazar.</p>
+</div>
+<div class="tk-row">
+<div class="tk-field">
+<label for="tk-email">E-posta adresin</label>
+<input autocomplete="email" id="tk-email" maxlength="254" name="email" required="" type="email"/>
+</div>
+<div class="tk-field">
+<label for="tk-device"><span>Telefon modeli</span> <span class="tk-optional">(isteğe bağlı)</span></label>
+<input autocomplete="off" id="tk-device" maxlength="80" name="device" type="text"/>
+</div>
+</div>
+<div class="tk-field">
+<label for="tk-message">Mesajın</label>
+<textarea id="tk-message" maxlength="4000" minlength="10" name="message" placeholder="Ne oldu, ne zaman oldu?" required="" rows="6"></textarea>
+</div>
+<div aria-hidden="true" class="tk-trap"><input autocomplete="off" name="website" tabindex="-1" type="text"/></div>
+<p class="tk-hint">Şifre ya da kart bilgisi gönderme. Biletini Google E-Tablolar’da saklarız, e-postanı yalnızca yanıt vermek için kullanırız.</p>
+<p class="tk-error" data-error="failed" hidden="" role="alert">Biletin gönderilemedi. Tekrar dene ya da <a href="mailto:support@tarkwn.com">support@tarkwn.com</a> adresine yaz.</p>
+<p class="tk-error" data-error="busy" hidden="" role="alert">Şu anda çok fazla bilet gönderildi. Bir saat sonra tekrar dene ya da <a href="mailto:support@tarkwn.com">support@tarkwn.com</a> adresine yaz.</p>
+<button class="btn btn-primary tk-send" data-sending="…" type="submit">Bileti gönder</button>
+</form>
+<div class="ticket tk-done" hidden="" id="ticket-done" role="status" tabindex="-1">
+<h2>Biletin alındı</h2>
+<p>Bilet numaran</p>
+<div class="tk-number"></div>
+<p class="tk-mailed">Numarayı e-postana da gönderdik. Bulamazsan spam klasörüne bak.</p>
+<button class="btn btn-ghost" id="ticket-again" type="button">Yeni bir bilet yaz</button>
+</div>
+<p>E-posta mı tercih edersin? <a href="mailto:support@tarkwn.com">support@tarkwn.com</a> adresine yaz.</p>
 <p style="margin-top:28px">Gizlilik politikaları: <a href="/inkfall-privacy/">Inkfall</a> · <a href="/prosort-privacy/">Pro Sort</a> · <a href="/weft-privacy/">Weft</a> · <a href="/zigline-privacy/">Zigline</a></p>
 <p>Verilerinin silinmesini mi istiyorsun? <a href="/tr/delete-data/">Verilerini sil</a> sayfasına bak. Oyunlarımız hakkında mı yazıyorsun? Logoları ve ekran görüntülerini <a href="/tr/press/">basın kitinden</a> al.</p>
 </div>
@@ -59,6 +110,7 @@
 <div>© 2026 Tarkwn</div>
 </div>
 </footer>
+<script src="/assets/support.js?v=3"></script>
 <!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "3d07dcf5b8f9496196541973a854a213"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
