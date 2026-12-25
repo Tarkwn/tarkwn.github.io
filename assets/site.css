@@ -93,7 +93,7 @@ section { padding: 48px 0; }
 .post { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; scroll-margin-top: 84px; }
 .post-cover { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--line); }
 .post-body { padding: 22px 24px; }
-.post-meta { display: flex; align-items: center; gap: 10px; font-size: .85rem; color: var(--muted); margin-bottom: 10px; }
+.post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: .85rem; color: var(--muted); margin-bottom: 10px; }
 .post-meta img { width: 28px; height: 28px; border-radius: 8px; }
 .tag { color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 2px 10px; font-weight: 700; font-size: .78rem; letter-spacing: .04em; }
 .post h2, .post h3 { margin: 0 0 8px; font-size: 1.3rem; letter-spacing: -.01em; }
@@ -111,7 +111,7 @@ a.post:hover { border-color: #3d3d47; transform: translateY(-2px); }
 
 .tag-soon { color: #ffd27a; background: rgba(255, 196, 80, .14); }
 .tag-big-update { color: var(--bg); background: var(--accent); }
-.post-meta:has(.tag-big-update) { flex-wrap: wrap; row-gap: 6px; }
+.post-meta > * { white-space: nowrap; }
 
 /* Before/after slider */
 .compare { --split: 50%; position: relative; overflow: hidden; aspect-ratio: 16 / 9; background: #080a0e; border-bottom: 1px solid var(--line); user-select: none; }
