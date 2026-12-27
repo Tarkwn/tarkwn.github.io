@@ -1,7 +1,5 @@
 name: Update the Discord kill counter
-on:
-  schedule:
-    - cron: "3-59/10 * * * *" # Every 10 minutes; GitHub may start it late.
+on: # The 5-minute timer is the Cloudflare Worker inkfall-discord-kills; this is the manual backup.
   workflow_dispatch:
     inputs:
       post_new:
