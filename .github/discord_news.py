@@ -1,4 +1,4 @@
-"""Posts news articles that are new on tarkwn.com to a Discord channel webhook.
+"""Posts patch notes that are new on tarkwn.com to a Discord channel webhook.
 
 Usage: discord_news.py OLD.html NEW.html [--send]
        discord_news.py --latest NEW.html [--send]
@@ -8,6 +8,7 @@ import json, os, re, sys, time, urllib.request
 from html.parser import HTMLParser
 
 SITE = "https://tarkwn.com"
+TAG = "PATCH NOTES"  # Articles without this tag are never sent.
 LIMIT = 3500  # Discord allows 4096 characters in an embed description.
 AGENT = "DiscordBot (https://tarkwn.com, 1.0)"
 BLOCKS = {"p", "li", "h3", "h4"}
@@ -74,18 +75,19 @@ def read(path):
     parser = News()
     with open(path, encoding="utf-8") as f:
         parser.feed(f.read())
-    return parser.posts
+    return [p for p in parser.posts if TAG in p["meta"]]
 
 
 def message(post):
-    link = f"{SITE}/news/#{post['id']}"
+    # ?lang=en keeps the site from switching to the visitor's language.
+    link = f"{SITE}/news/?lang=en#{post['id']}"
     text, cut = "", False
     for line in post["lines"]:
         if len(text) + len(line) > LIMIT:
             cut = True
             break
         text += line + "\n"
-    text = text.strip() + ("\n\n…" if cut else "") + f"\n\n[Read on the site]({link}) · [Türkçe]({SITE}/tr/news/#{post['id']})"
+    text = text.strip() + ("\n\n…" if cut else "") + f"\n\n[Read on the site]({link})"
     embed = {"title": post["title"][:256], "url": link, "description": text, "color": 0xB3261E,
              "footer": {"text": " · ".join(post["meta"])[:2048]}}
     if post["image"]:
