@@ -34,11 +34,15 @@ def main():
         return print("No webhook set, nothing to do")
     try:
         value = total()
-        request(f"{hook}/messages/{MESSAGE}", "PATCH", message(value))
-        print(f"Updated: {value:,}")
+        if os.environ.get("POST_NEW") == "true":
+            print(f"::notice::New message id {request(hook + '?wait=true', 'POST', message(value))['id']}")
+        else:
+            request(f"{hook}/messages/{MESSAGE}", "PATCH", message(value))
+            print(f"Updated: {value:,}")
     except OSError as e:
         # A warning instead of a failed run, or GitHub would mail the owner every 10 minutes.
-        print(f"::warning::Counter not updated: {type(e).__name__} {getattr(e, 'code', '')}")
+        why = e.read().decode(errors="replace")[:200] if hasattr(e, "read") else type(e).__name__
+        print(f"::warning::Counter not updated: {getattr(e, 'code', '')} {why}")
 
 
 if __name__ == "__main__":

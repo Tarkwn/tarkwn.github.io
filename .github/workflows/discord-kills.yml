@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "3-59/10 * * * *" # Every 10 minutes; GitHub may start it late.
   workflow_dispatch:
+    inputs:
+      post_new:
+        description: Post a new counter message instead of updating the old one
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency: discord-kills
@@ -15,4 +20,5 @@ jobs:
       - name: Update the message
         env:
           DISCORD_GAMES_WEBHOOK_URL: ${{ secrets.DISCORD_GAMES_WEBHOOK_URL }}
+          POST_NEW: ${{ inputs.post_new }}
         run: python3 .github/discord_kills.py
