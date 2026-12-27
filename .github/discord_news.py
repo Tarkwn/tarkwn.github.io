@@ -1,14 +1,16 @@
-"""Posts patch notes that are new on tarkwn.com to a Discord channel webhook.
+"""Posts articles that are new on tarkwn.com to Discord: patch notes to one channel, other news to another.
 
 Usage: discord_news.py OLD.html NEW.html [--send]
-       discord_news.py --latest NEW.html [--send]
-Without --send it only prints the messages. The webhook address comes from DISCORD_WEBHOOK_URL.
+       discord_news.py --latest-patch NEW.html [--send]
+       discord_news.py --latest-news NEW.html [--send]
+Without --send it only prints the messages. The webhook addresses come from
+DISCORD_WEBHOOK_URL (patch notes) and DISCORD_NEWS_WEBHOOK_URL (other news).
 """
 import json, os, re, sys, time, urllib.request
 from html.parser import HTMLParser
 
 SITE = "https://tarkwn.com"
-TAG = "PATCH NOTES"  # Articles without this tag are never sent.
+TAG = "PATCH NOTES"  # Articles with this tag go to the patch notes channel.
 LIMIT = 3500  # Discord allows 4096 characters in an embed description.
 AGENT = "DiscordBot (https://tarkwn.com, 1.0)"
 BLOCKS = {"p", "li", "h3", "h4"}
@@ -75,7 +77,11 @@ def read(path):
     parser = News()
     with open(path, encoding="utf-8") as f:
         parser.feed(f.read())
-    return [p for p in parser.posts if TAG in p["meta"]]
+    return parser.posts
+
+
+def webhook(post):
+    return "DISCORD_WEBHOOK_URL" if TAG in post["meta"] else "DISCORD_NEWS_WEBHOOK_URL"
 
 
 def message(post):
@@ -111,8 +117,10 @@ def wait_until_live(post_id):
 
 def main():
     posts = read(sys.argv[2])
-    if sys.argv[1] == "--latest":
-        known = {p["id"] for p in posts[1:]}
+    if sys.argv[1].startswith("--latest-"):
+        name = "DISCORD_NEWS_WEBHOOK_URL" if sys.argv[1] == "--latest-news" else "DISCORD_WEBHOOK_URL"
+        newest = next(p for p in posts if webhook(p) == name)
+        known = {p["id"] for p in posts if p is not newest}
     else:
         known = {p["id"] for p in read(sys.argv[1])}
     fresh = [p for p in posts if p["id"] not in known]
@@ -122,10 +130,13 @@ def main():
     for post in reversed(fresh):
         body = message(post)
         if "--send" not in sys.argv:
-            print(json.dumps(body, ensure_ascii=False, indent=1))
+            print(webhook(post), json.dumps(body, ensure_ascii=False, indent=1))
+            continue
+        if not os.environ.get(webhook(post)):
+            print("skipped", post["id"], "- no", webhook(post))
             continue
         wait_until_live(post["id"])
-        request(os.environ["DISCORD_WEBHOOK_URL"], json.dumps(body).encode()).close()
+        request(os.environ[webhook(post)], json.dumps(body).encode()).close()
         print("sent", post["id"])
         time.sleep(1)
 

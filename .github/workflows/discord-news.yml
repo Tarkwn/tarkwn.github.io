@@ -3,7 +3,13 @@ on:
   push:
     branches: [main]
     paths: [news/index.html]
-  workflow_dispatch: # The "Run workflow" button sends the newest article.
+  workflow_dispatch: # The "Run workflow" button sends the newest article of the chosen kind.
+    inputs:
+      kind:
+        description: What to send again
+        type: choice
+        options: [patch, news]
+        default: patch
 permissions:
   contents: read
 jobs:
@@ -17,9 +23,10 @@ jobs:
       - name: Post new articles
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_NEWS_WEBHOOK_URL: ${{ secrets.DISCORD_NEWS_WEBHOOK_URL }}
+          KIND: ${{ inputs.kind }}
           BEFORE: ${{ github.event.before }}
         run: |
-          if [ -z "$DISCORD_WEBHOOK_URL" ]; then echo "No webhook set, nothing to do"; exit 0; fi
-          if [ -z "$BEFORE" ]; then python3 .github/discord_news.py --latest news/index.html --send; exit; fi
+          if [ -z "$BEFORE" ]; then python3 .github/discord_news.py "--latest-$KIND" news/index.html --send; exit; fi
           git show "$BEFORE:news/index.html" > /tmp/old.html
           python3 .github/discord_news.py /tmp/old.html news/index.html --send
