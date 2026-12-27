@@ -1,0 +1,9 @@
+.kills { margin: 0 0 16px; font-variant-numeric: tabular-nums; }
+.kills[hidden] { display: none; }
+.kills span { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: .85rem; }
+.kills span::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); animation: kills-live 1.6s ease-in-out infinite; }
+.kills b { display: block; font-size: 1.5rem; line-height: 1.3; letter-spacing: -.01em; }
+.game-hero .kills { margin: 24px 0 0; }
+.game-hero .kills b { font-size: clamp(2rem, 7vw, 3rem); line-height: 1.15; }
+@keyframes kills-live { 50% { opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { .kills span::before { animation: none; } }
