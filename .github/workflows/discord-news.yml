@@ -1,0 +1,25 @@
+name: Post news to Discord
+on:
+  push:
+    branches: [main]
+    paths: [news/index.html]
+  workflow_dispatch: # The "Run workflow" button sends the newest article.
+permissions:
+  contents: read
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Post new articles
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -z "$DISCORD_WEBHOOK_URL" ]; then echo "No webhook set, nothing to do"; exit 0; fi
+          if [ -z "$BEFORE" ]; then python3 .github/discord_news.py --latest news/index.html --send; exit; fi
+          git show "$BEFORE:news/index.html" > /tmp/old.html
+          python3 .github/discord_news.py /tmp/old.html news/index.html --send
