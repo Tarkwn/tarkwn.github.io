@@ -5,7 +5,7 @@ The webhook address comes from DISCORD_GAMES_WEBHOOK_URL; the message must have 
 import json, os, time, urllib.request
 
 TOTAL = "https://inkfall-e62a5-default-rtdb.firebaseio.com/stats/zombieKills.json"
-MESSAGE = "1586569335227285688"
+MESSAGE = "1586572461368152198"
 HEADERS = {"User-Agent": "DiscordBot (https://tarkwn.com, 1.0)", "Content-Type": "application/json"}
 
 
