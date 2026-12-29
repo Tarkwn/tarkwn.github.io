@@ -13,7 +13,7 @@
 <meta content="https://tarkwn.com/assets/inkfall/game-cover.png?v=2" property="og:image"/>
 <meta content="https://tarkwn.com/id/" property="og:url"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<link href="/assets/site.css?v=24" rel="stylesheet"/>
+<link href="/assets/site.css?v=25" rel="stylesheet"/>
 <link href="/assets/kills.css?v=1" rel="stylesheet"/>
 <link rel="alternate" hreflang="en" href="https://tarkwn.com/">
 <link rel="alternate" hreflang="tr" href="https://tarkwn.com/tr/">
@@ -46,6 +46,7 @@
 <h1 class="section-title news-title">Yang baru</h1>
 <a href="/id/news/">Semua berita →</a>
 </div>
+<div class="news-cards">
 <div class="news-leads">
 <a class="post post-lead" href="/id/news/#inkfall-ios">
 <img alt="Ponsel yang menampilkan sampul Inkfall: pemain berhadapan dengan bos raksasa dan gerombolannya" class="post-cover" height="720" src="/assets/inkfall/ios-soon.webp?v=1" width="1280"/>
@@ -99,6 +100,27 @@
 </div>
 </a>
 </div>
+</div>
+<script>
+      // Wide screens: each card goes to the shortest of three columns, so short cards leave no gap.
+      (() => {
+        const list = document.querySelector('.news-cards'), posts = [...list.querySelectorAll('.post')], wide = matchMedia('(min-width: 1100px)');
+        const place = () => {
+          const ends = [1, 1, 1];
+          posts.forEach(p => {
+            if (!wide.matches) { p.style.gridArea = ''; return; }
+            const c = ends.indexOf(Math.min(...ends)), rows = p.offsetHeight + 18;
+            p.style.gridArea = `${ends[c]} / ${c + 1} / span ${rows}`;
+            ends[c] += rows;
+          });
+          list.classList.toggle('placed', wide.matches);
+        };
+        place();
+        const seen = new ResizeObserver(place);
+        posts.forEach(p => seen.observe(p));
+        wide.addEventListener('change', place);
+      })();
+      </script>
 </div>
 </section>
 <div class="wrap hero">

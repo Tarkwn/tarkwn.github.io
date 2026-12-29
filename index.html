@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://tarkwn.com/assets/inkfall/game-cover.png?v=2">
 <meta property="og:url" content="https://tarkwn.com/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/assets/site.css?v=24">
+<link rel="stylesheet" href="/assets/site.css?v=25">
 <link rel="stylesheet" href="/assets/kills.css?v=1">
 <!--i18n-->
 <link rel="alternate" hreflang="en" href="https://tarkwn.com/">
@@ -49,6 +49,7 @@
         <h1 class="section-title news-title">What's new</h1>
         <a href="/news/">All news →</a>
       </div>
+      <div class="news-cards">
       <div class="news-leads">
       <a class="post post-lead" href="/news/#inkfall-ios">
         <img class="post-cover" src="/assets/inkfall/ios-soon.webp?v=1" alt="A phone showing the Inkfall cover: the player facing a giant boss and its horde" width="1280" height="720">
@@ -103,6 +104,27 @@
         </a>
 
       </div>
+      </div>
+      <script>
+      // Wide screens: each card goes to the shortest of three columns, so short cards leave no gap.
+      (() => {
+        const list = document.querySelector('.news-cards'), posts = [...list.querySelectorAll('.post')], wide = matchMedia('(min-width: 1100px)');
+        const place = () => {
+          const ends = [1, 1, 1];
+          posts.forEach(p => {
+            if (!wide.matches) { p.style.gridArea = ''; return; }
+            const c = ends.indexOf(Math.min(...ends)), rows = p.offsetHeight + 18;
+            p.style.gridArea = `${ends[c]} / ${c + 1} / span ${rows}`;
+            ends[c] += rows;
+          });
+          list.classList.toggle('placed', wide.matches);
+        };
+        place();
+        const seen = new ResizeObserver(place);
+        posts.forEach(p => seen.observe(p));
+        wide.addEventListener('change', place);
+      })();
+      </script>
     </div>
   </section>
 
