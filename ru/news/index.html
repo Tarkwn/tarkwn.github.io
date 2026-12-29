@@ -12,7 +12,7 @@
 <meta content="Что нового в играх Tarkwn." property="og:description"/>
 <meta content="https://tarkwn.com/assets/inkfall/feature.jpg?v=2" property="og:image"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<link href="/assets/site.css?v=23" rel="stylesheet"/>
+<link href="/assets/site.css?v=24" rel="stylesheet"/>
 <link rel="alternate" hreflang="en" href="https://tarkwn.com/news/">
 <link rel="alternate" hreflang="tr" href="https://tarkwn.com/tr/news/">
 <link rel="alternate" hreflang="de" href="https://tarkwn.com/de/news/">
@@ -25,7 +25,7 @@
 <link rel="alternate" hreflang="id" href="https://tarkwn.com/id/news/">
 <link rel="alternate" hreflang="x-default" href="https://tarkwn.com/news/">
 </head>
-<body>
+<body class="wide">
 <header class="top">
 <div class="wrap">
 <a class="brand" href="/ru/"><span class="brand-dot"></span>TARKWN</a>
@@ -43,10 +43,11 @@
 <h1>Что нового</h1>
 <p class="lead">Обновления, события и новый контент в наших играх.</p>
 </div>
-<section aria-labelledby="upcoming-title" class="news-upcoming" id="upcoming-updates">
+<section class="news-upcoming" id="upcoming-updates">
 <div class="wrap">
 <h2 class="section-title" id="upcoming-title">Предстоящие обновления</h2>
-<div class="news-list">
+<div class="news-list news-columns">
+<!-- Upcoming updates first, then released posts, newest first. Copy an <article> block to add a new one. -->
 <article class="post" id="inkfall-ios">
 <img alt="Телефон с обложкой Inkfall: игрок перед огромным боссом и его ордой" class="post-cover" height="720" src="/assets/inkfall/ios-soon.webp?v=1" width="1280"/>
 <div class="post-body">
@@ -61,6 +62,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag tag-soon">СКОРО</span><span>Inkfall · следующее обновление</span></div>
 <h3>Скоро появятся три новых оружия</h3>
 <p>Огнемёт, арбалет и пиломёт пополнят арсенал Inkfall в следующем обновлении.</p>
+</div>
+<details class="post-more">
+<summary>Подробнее</summary>
+<div class="post-body">
 <ul>
 <li><strong>Огнемёт</strong>: непрерывная струя огня против толпы вблизи. Задетые зомби продолжают гореть.</li>
 <li><strong>Арбалет</strong>: медленный, но мощный. Один болт пробивает целый ряд зомби.</li>
@@ -68,18 +73,18 @@
 </ul>
 <p>В ролике каждое оружие показано с одной из своих эволюций: «Выжженная земля» оставляет горящую землю, «Тройной болт» выпускает три болта сразу, а «Парные пилы» запускают две пилы бок о бок.</p>
 </div>
+</details>
 </article>
-</div>
-</div>
-</section>
-<div class="wrap news-list">
-<!-- Newest post first. Copy an <article> block to add a new one. -->
 <article class="post" id="inkfall-0-6-2">
 <img alt="Старая библиотека: высокие книжные полки, стол для чтения и красные ковры в тёплом свете" class="post-cover" height="720" src="/assets/inkfall/maps/old-library.webp?v=1" width="1280"/>
 <div class="post-body">
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">СПИСОК ИЗМЕНЕНИЙ</span><span>Inkfall 0.6.2</span><time datetime="2026-12-27">27 декабря 2026 г.</time></div>
 <h2>Более мягкое начало</h2>
 <p>Первые орды бьют слабее, новые зомби появляются по мере открытия карт, а гигантские метки фонарей в Старой библиотеке исправлены.</p>
+</div>
+<details class="post-more">
+<summary>Подробнее</summary>
+<div class="post-body">
 <ul>
 <li>Каждая из первых трёх орд теперь повышает урон врагов на 8% (было 15%). После третьей орды враги наносят 1,26x урона (было 1,52x).</li>
 <li>Орды с четвёртой по девятую теперь повышают его на 19% каждая (было 15%), поэтому конец забега остаётся почти таким же опасным: 3,58x после девятой орды (было 3,52x).</li>
@@ -106,6 +111,7 @@
 <p>Спасибо за все ваши отзывы, замечания и сообщения об ошибках, пишите ещё!</p>
 <a class="more" href="https://play.google.com/store/apps/details?id=com.tarkwn.Inkfall">Обновить в Google Play →</a>
 </div>
+</details>
 </article>
 <article class="post" id="inkfall-0-6-1">
 <img alt="Новое Подземелье: разбитый ряд зарешечённых камер в свете факелов" class="post-cover" height="720" src="/assets/inkfall/maps/dungeon-rebuilt.webp?v=2" width="1280"/>
@@ -113,6 +119,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">СПИСОК ИЗМЕНЕНИЙ</span><span>Inkfall 0.6.1</span><time datetime="2026-12-25">25 декабря 2026 г.</time></div>
 <h2>Подземелье построено заново</h2>
 <p>Новое Подземелье, эволюция «Огненное кольцо», своя музыка на каждой карте и сообщения об ошибках прямо из игры.</p>
+</div>
+<details class="post-more">
+<summary>Подробнее</summary>
+<div class="post-body">
 <ul>
 <li>Построено с нуля: три широких зала с рядами зарешечённых камер, стены в свете факелов, цепи, железные клетки и большие арочные ворота.</li>
 <li>Некоторые камеры разбиты, по две рядом, и через них можно пройти в соседний зал.</li>
@@ -175,6 +185,7 @@
 <p>Спасибо за все ваши отзывы и замечания, пишите ещё!</p>
 <a class="more" href="https://play.google.com/store/apps/details?id=com.tarkwn.Inkfall">Обновить в Google Play →</a>
 </div>
+</details>
 </article>
 <article class="post" id="inkfall-0-6-0">
 <video aria-label="Железноголовый, Блевун и Волдырь во время игры в Inkfall" autoplay="" class="post-cover" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/zombies/zombies-reel-poster-ru.jpg?v=5" preload="metadata" src="/assets/inkfall/zombies/zombies-reel-ru.mp4?v=5" width="1280"></video>
@@ -182,6 +193,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag tag-big-update">КРУПНОЕ ОБНОВЛЕНИЕ</span><span class="tag">СПИСОК ИЗМЕНЕНИЙ</span><span>Inkfall 0.6.0</span><time datetime="2026-12-24">24 декабря 2026 г.</time></div>
 <h2>Две новые карты, два новых зомби</h2>
 <p>Заброшенная станция и Разрушенная обсерватория открывают двери, а Блевун и Волдырь пополняют орду. Кроме того, появились ежедневная награда и второе древо умений.</p>
+</div>
+<details class="post-more">
+<summary>Подробнее</summary>
+<div class="post-body">
 <h3 id="new-maps" style="scroll-margin-top: 84px">Две новые карты</h3>
 <div class="gallery gallery-wide">
 <video aria-label="Медленный пролёт над Заброшенной станцией" autoplay="" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/maps/station-poster.jpg?v=1" preload="metadata" src="/assets/inkfall/maps/station.mp4?v=1" width="1280"></video>
@@ -228,11 +243,17 @@
 </ul>
 <a class="more" href="https://play.google.com/store/apps/details?id=com.tarkwn.Inkfall">Обновить в Google Play →</a>
 </div>
+</details>
 </article>
 <article class="post" id="inkfall-0-5-2">
 <div class="post-body">
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">СПИСОК ИЗМЕНЕНИЙ</span><time datetime="2026-12-19">19 декабря 2026 г.</time></div>
 <h2>Inkfall 0.5.2</h2>
+<p>Исправлен учёт прогресса испытаний, уточнены описания и подсказки.</p>
+</div>
+<details class="post-more">
+<summary>Подробнее</summary>
+<div class="post-body">
 <ul>
 <li>Кипящая скала теперь засчитывает врагов, которые погибают, пока горят в кислотных лужах.</li>
 <li>Исправлен учёт прогресса в испытаниях на заморозку, движение по дороге, стартовое оружие и в ежедневных испытаниях.</li>
@@ -240,12 +261,18 @@
 <li>В версии <a class="more" href="#inkfall-weapons-and-maps">0.5.1</a> при полной прокачке число обновлений снизилось с 11 до 5, а число исключений — с 10 до 4.</li>
 </ul>
 </div>
+</details>
 </article>
 <article class="post" id="inkfall-weapons-and-maps">
 <video aria-label="M4A1, ППШ-41 и гранатомёт по очереди против толпы зомби" autoplay="" class="post-cover" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/guns/guns-reel-poster.jpg?v=1" preload="auto" src="/assets/inkfall/guns/guns-reel.mp4?v=1" width="1280"></video>
 <div class="post-body">
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag tag-big-update">КРУПНОЕ ОБНОВЛЕНИЕ</span><span class="tag">СПИСОК ИЗМЕНЕНИЙ</span><span>Inkfall 0.5.1 · <time datetime="2026-12-18">18 декабря 2026 г.</time></span></div>
 <h2>Три новых оружия и обновлённые карты</h2>
+<p>Арсенал пополнили M4A1, ППШ-41 и гранатомёт. Все существующие карты перестроены с нуля.</p>
+</div>
+<details class="post-more">
+<summary>Подробнее</summary>
+<div class="post-body">
 <h3>Изменения в этой версии</h3>
 <ul>
 <li>Сетевой кооператив для группы до 4 игроков.</li>
@@ -297,6 +324,7 @@
 </div>
 <p>Новый облик настроен и для режима производительности, так что его получат и более слабые телефоны.</p>
 </div>
+</details>
 </article>
 <script>
     (() => {
@@ -353,6 +381,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">INKFALL</span><time datetime="2026-12-12">12 декабря 2026</time></div>
 <h2>Восходит Кровавая луна</h2>
 <p>Наше самое большое обновление Inkfall добавляет совершенно новую сложность и делает игру плавнее на любом телефоне.</p>
+</div>
+<details class="post-more">
+<summary>Подробнее</summary>
+<div class="post-body">
 <ul>
 <li><b>Сложность «Кровавая луна»:</b> более жёсткий способ пройти каждую карту — с более сильными и смертоносными зомби.</li>
 <li><b>Большой прирост производительности</b>, особенно на слабых телефонах.</li>
@@ -368,6 +400,7 @@
 </ul>
 <a class="more" href="https://play.google.com/store/apps/details?id=com.tarkwn.Inkfall">Обновить в Google Play →</a>
 </div>
+</details>
 </article>
 <article class="post" id="winter-holiday-pack">
 <img alt="Шапки Санты, эльфа и звезды из пакета «Зимние праздники»" class="post-cover" height="720" src="/assets/inkfall/holiday.webp" width="1280"/>
@@ -375,6 +408,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">INKFALL</span><time datetime="2026-12-01">1 декабря 2026</time></div>
 <h2>Пакет «Зимние праздники»</h2>
 <p>Праздники добрались до орды. Ограниченное время во внутриигровом магазине есть праздничный набор для вашего человечка.</p>
+</div>
+<details class="post-more">
+<summary>Подробнее</summary>
+<div class="post-body">
 <ul>
 <li><b>Три праздничные шапки:</b> Санта, эльф и звезда.</li>
 <li><b>Контур-леденец</b> для вашего персонажа.</li>
@@ -383,8 +420,11 @@
 </ul>
 <p>В магазине до 6 января 2027 года.</p>
 </div>
+</details>
 </article>
 </div>
+</div>
+</section>
 </main>
 <footer>
 <div class="wrap">
@@ -430,6 +470,40 @@
     dlg.addEventListener('click', e => { if (e.target === dlg || e.target === img.parentNode) dlg.close(); });
     dlg.addEventListener('close', () => { vid.pause(); vid.removeAttribute('src'); });
     dlg.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
+  })();
+  </script>
+<script>
+  // Wide screens: each post goes to the shorter of two columns, newest first.
+  (() => {
+    const list = document.querySelector('.news-columns'), posts = [...list.querySelectorAll(':scope > .post')], wide = matchMedia('(min-width: 1100px)');
+    const place = () => {
+      const ends = [1, 1];
+      posts.forEach(p => {
+        if (!wide.matches) { p.style.gridArea = ''; return; }
+        const c = ends[1] < ends[0] ? 1 : 0, rows = Math.ceil(p.offsetHeight) + 18;
+        p.style.gridArea = `${ends[c]} / ${c + 1} / span ${rows}`;
+        ends[c] += rows;
+      });
+      list.classList.toggle('placed', wide.matches);
+    };
+    // A link to a post, or to a heading inside it, opens that post.
+    const show = () => {
+      const target = location.hash && document.getElementById(location.hash.slice(1)), post = target && target.closest('.post');
+      const more = post && post.querySelector('.post-more');
+      if (more) more.open = true;
+      place();
+      if (post) target.scrollIntoView({ behavior: 'instant' });
+    };
+    show();
+    addEventListener('hashchange', show);
+    list.addEventListener('click', e => {
+      if (e.target.closest('a[href="' + location.hash + '"]')) return show();
+      const head = e.target.closest('.post > .post-body'), more = head && head.nextElementSibling;
+      if (more && !e.target.closest('a') && !String(getSelection())) more.open = !more.open;
+    });
+    const seen = new ResizeObserver(place);
+    posts.forEach(p => seen.observe(p));
+    wide.addEventListener('change', place);
   })();
   </script>
 <!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "3d07dcf5b8f9496196541973a854a213"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->

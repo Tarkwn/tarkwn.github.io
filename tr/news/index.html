@@ -12,7 +12,7 @@
 <meta content="Tarkwn oyunlarındaki yenilikler." property="og:description"/>
 <meta content="https://tarkwn.com/assets/inkfall/feature.jpg?v=2" property="og:image"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<link href="/assets/site.css?v=23" rel="stylesheet"/>
+<link href="/assets/site.css?v=24" rel="stylesheet"/>
 <link rel="alternate" hreflang="en" href="https://tarkwn.com/news/">
 <link rel="alternate" hreflang="tr" href="https://tarkwn.com/tr/news/">
 <link rel="alternate" hreflang="de" href="https://tarkwn.com/de/news/">
@@ -25,7 +25,7 @@
 <link rel="alternate" hreflang="id" href="https://tarkwn.com/id/news/">
 <link rel="alternate" hreflang="x-default" href="https://tarkwn.com/news/">
 </head>
-<body>
+<body class="wide">
 <header class="top">
 <div class="wrap">
 <a class="brand" href="/tr/"><span class="brand-dot"></span>TARKWN</a>
@@ -43,10 +43,11 @@
 <h1>Yenilikler</h1>
 <p class="lead">Oyunlarımızdaki güncellemeler, etkinlikler ve yeni içerikler.</p>
 </div>
-<section aria-labelledby="upcoming-title" class="news-upcoming" id="upcoming-updates">
+<section class="news-upcoming" id="upcoming-updates">
 <div class="wrap">
 <h2 class="section-title" id="upcoming-title">Yaklaşan güncellemeler</h2>
-<div class="news-list">
+<div class="news-list news-columns">
+<!-- Upcoming updates first, then released posts, newest first. Copy an <article> block to add a new one. -->
 <article class="post" id="inkfall-ios">
 <img alt="Inkfall kapağını gösteren bir telefon: oyuncu dev bir boss ve sürüsünün karşısında" class="post-cover" height="720" src="/assets/inkfall/ios-soon.webp?v=1" width="1280"/>
 <div class="post-body">
@@ -61,6 +62,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag tag-soon">YAKINDA</span><span>Inkfall · sonraki güncelleme</span></div>
 <h3>Üç yeni silah geliyor</h3>
 <p>Alev Silahı, Arbalet ve Testere Fırlatıcı sonraki güncellemede Inkfall cephaneliğine katılıyor.</p>
+</div>
+<details class="post-more">
+<summary>Ayrıntılar</summary>
+<div class="post-body">
 <ul>
 <li><strong>Alev Silahı</strong>: yakındaki kalabalığa kesintisiz ateş püskürtür. Alevin değdiği zombiler yanmaya devam eder.</li>
 <li><strong>Arbalet</strong>: yavaş ama ağır. Tek ok, sıra halindeki bütün zombileri delip geçer.</li>
@@ -68,18 +73,18 @@
 </ul>
 <p>Klipte her silah kendi evrimlerinden biriyle görünüyor: Kavrulmuş Toprak yerde yanan bir iz bırakır, Üçlü Ok aynı anda üç ok atar, İkiz Testere yan yana iki testere fırlatır.</p>
 </div>
+</details>
 </article>
-</div>
-</div>
-</section>
-<div class="wrap news-list">
-<!-- Newest post first. Copy an <article> block to add a new one. -->
 <article class="post" id="inkfall-0-6-2">
 <img alt="Eski Kütüphane: sıcak ışıkta yüksek kitaplıklar, bir okuma masası ve kırmızı halılar" class="post-cover" height="720" src="/assets/inkfall/maps/old-library.webp?v=1" width="1280"/>
 <div class="post-body">
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">YAMA NOTLARI</span><span>Inkfall 0.6.2</span><time datetime="2026-12-27">27 Aralık 2026</time></div>
 <h2>Daha yumuşak bir başlangıç</h2>
 <p>İlk sürüler daha az hasar veriyor, yeni zombiler sen harita açtıkça geliyor ve Eski Kütüphane’deki dev fener işaretleri düzeldi.</p>
+</div>
+<details class="post-more">
+<summary>Ayrıntılar</summary>
+<div class="post-body">
 <ul>
 <li>İlk üç sürünün her biri artık düşman hasarını %8 artırıyor (eskiden %15). Üçüncü sürüden sonra düşmanlar 1,26 kat hasar veriyor (eskiden 1,52 kat).</li>
 <li>Dördüncüden dokuzuncuya kadar her sürü ise %19 artırıyor (eskiden %15). Böylece oyunun sonu neredeyse eskisi kadar tehlikeli: dokuzuncu sürüden sonra 3,58 kat (eskiden 3,52 kat).</li>
@@ -106,6 +111,7 @@
 <p>Bütün yorumların, geri bildirimlerin ve hata raporların için teşekkürler, yazmaya devam et!</p>
 <a class="more" href="https://play.google.com/store/apps/details?id=com.tarkwn.Inkfall">Google Play'de güncelle →</a>
 </div>
+</details>
 </article>
 <article class="post" id="inkfall-0-6-1">
 <img alt="Yeni Zindan: meşalelerle aydınlanan, bir kısmı parçalanmış parmaklıklı hücreler" class="post-cover" height="720" src="/assets/inkfall/maps/dungeon-rebuilt.webp?v=2" width="1280"/>
@@ -113,6 +119,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">YAMA NOTLARI</span><span>Inkfall 0.6.1</span><time datetime="2026-12-25">25 Aralık 2026</time></div>
 <h2>Zindan baştan yapıldı</h2>
 <p>Yeni bir Zindan, Ateş Çemberi evrimi, her haritaya ayrı müzik ve oyunun içinden hata bildirme.</p>
+</div>
+<details class="post-more">
+<summary>Ayrıntılar</summary>
+<div class="post-body">
 <ul>
 <li>Sıfırdan yapıldı: sıra sıra parmaklıklı hücreleri, meşaleli duvarları, zincirleri, demir kafesleri ve büyük kemerli kapıları olan üç geniş salon.</li>
 <li>Bazı yan yana iki hücre parçalanmış, içlerinden geçip diğer salona yürüyebilirsin.</li>
@@ -175,6 +185,7 @@
 <p>Bütün yorumların ve geri bildirimlerin için teşekkürler, yazmaya devam et!</p>
 <a class="more" href="https://play.google.com/store/apps/details?id=com.tarkwn.Inkfall">Google Play'de güncelle →</a>
 </div>
+</details>
 </article>
 <article class="post" id="inkfall-0-6-0">
 <video aria-label="Inkfall oynanışı sırasında Miğferli, Kusmuk ve Çıban" autoplay="" class="post-cover" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/zombies/zombies-reel-poster-tr.jpg?v=5" preload="metadata" src="/assets/inkfall/zombies/zombies-reel-tr.mp4?v=5" width="1280"></video>
@@ -182,6 +193,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag tag-big-update">BÜYÜK GÜNCELLEME</span><span class="tag">YAMA NOTLARI</span><span>Inkfall 0.6.0</span><time datetime="2026-12-24">24 Aralık 2026</time></div>
 <h2>İki yeni harita, iki yeni zombi</h2>
 <p>Terk Edilmiş İstasyon ve Kırık Rasathane kapılarını açıyor, Kusmuk ve Çıban sürüye katılıyor. Günlük ödül ve ikinci yetenek ağacı da bu sürümle geliyor.</p>
+</div>
+<details class="post-more">
+<summary>Ayrıntılar</summary>
+<div class="post-body">
 <h3 id="new-maps" style="scroll-margin-top: 84px">İki yeni harita</h3>
 <div class="gallery gallery-wide">
 <video aria-label="Terk Edilmiş İstasyon’un üzerinde yavaş bir tur" autoplay="" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/maps/station-poster.jpg?v=1" preload="metadata" src="/assets/inkfall/maps/station.mp4?v=1" width="1280"></video>
@@ -228,11 +243,17 @@
 </ul>
 <a class="more" href="https://play.google.com/store/apps/details?id=com.tarkwn.Inkfall">Google Play'de güncelle →</a>
 </div>
+</details>
 </article>
 <article class="post" id="inkfall-0-5-2">
 <div class="post-body">
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">YAMA NOTLARI</span><time datetime="2026-12-19">19 Aralık 2026</time></div>
 <h2>Inkfall 0.5.2</h2>
+<p>Meydan okumalarda ilerleme takibi düzeltildi. Açıklamalar ve ipuçları daha anlaşılır hâle getirildi.</p>
+</div>
+<details class="post-more">
+<summary>Ayrıntılar</summary>
+<div class="post-body">
 <ul>
 <li>Kaynayan Kaya artık asit havuzunda yanarken ölen düşmanları sayıyor.</li>
 <li>Dondurma, Yolda Kal, başlangıç silahı ve günlük meydan okumalar için ilerleme takibi düzeltildi.</li>
@@ -240,12 +261,18 @@
 <li><a class="more" href="#inkfall-weapons-and-maps">0.5.1</a> sürümünde, tam yükseltmeyle gelen Yenile hakkı 11’den 5’e, Ele hakkı ise 10’dan 4’e düşürüldü.</li>
 </ul>
 </div>
+</details>
 </article>
 <article class="post" id="inkfall-weapons-and-maps">
 <video aria-label="M4A1, PPSh-41 ve Bombaatar sırayla bir zombi kalabalığına karşı" autoplay="" class="post-cover" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/guns/guns-reel-poster.jpg?v=1" preload="auto" src="/assets/inkfall/guns/guns-reel.mp4?v=1" width="1280"></video>
 <div class="post-body">
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag tag-big-update">BÜYÜK GÜNCELLEME</span><span class="tag">YAMA NOTLARI</span><span>Inkfall 0.5.1 · <time datetime="2026-12-18">18 Aralık 2026</time></span></div>
 <h2>Üç yeni silah ve yenilenen haritalar</h2>
+<p>M4A1, PPSh-41 ve Bombaatar olmak üzere üç yeni silah. Tüm mevcut haritalar baştan yapıldı.</p>
+</div>
+<details class="post-more">
+<summary>Ayrıntılar</summary>
+<div class="post-body">
 <h3>Bu sürümdeki değişiklikler</h3>
 <ul>
 <li>4 oyuncuya kadar çevrimiçi eşli oyun.</li>
@@ -297,6 +324,7 @@
 </div>
 <p>Yeni görünüm Performans modu için de ayarlandı, yani düşük donanımlı telefonlar da bundan payını alıyor.</p>
 </div>
+</details>
 </article>
 <script>
     (() => {
@@ -353,6 +381,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">INKFALL</span><time datetime="2026-12-12">12 Aralık 2026</time></div>
 <h2>Kanlı Ay doğuyor</h2>
 <p>Şimdiye kadarki en büyük Inkfall güncellemesi yepyeni bir zorluk ekliyor ve oyunu her telefonda daha akıcı hale getiriyor.</p>
+</div>
+<details class="post-more">
+<summary>Ayrıntılar</summary>
+<div class="post-body">
 <ul>
 <li><b>Kanlı Ay zorluğu:</b> daha güçlü, daha ölümcül zombilerle her haritayı oynamanın daha zorlu bir yolu.</li>
 <li>Özellikle düşük donanımlı telefonlarda <b>büyük performans artışı</b>.</li>
@@ -368,6 +400,7 @@
 </ul>
 <a class="more" href="https://play.google.com/store/apps/details?id=com.tarkwn.Inkfall">Google Play'de güncelle →</a>
 </div>
+</details>
 </article>
 <article class="post" id="winter-holiday-pack">
 <img alt="Kış Tatili Paketi'nden Noel Baba, Elf ve Yıldız şapkaları" class="post-cover" height="720" src="/assets/inkfall/holiday.webp" width="1280"/>
@@ -375,6 +408,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">INKFALL</span><time datetime="2026-12-01">1 Aralık 2026</time></div>
 <h2>Kış Tatili Paketi</h2>
 <p>Tatil sürüye de ulaştı. Sınırlı bir süre boyunca oyun içi mağazada çöp adamın için bayram paketi var.</p>
+</div>
+<details class="post-more">
+<summary>Ayrıntılar</summary>
+<div class="post-body">
 <ul>
 <li><b>Üç tatil şapkası:</b> Noel Baba, Elf ve Yıldız.</li>
 <li>Karakterin için <b>şeker kamışı dış çizgisi</b>.</li>
@@ -383,8 +420,11 @@
 </ul>
 <p>6 Ocak 2027'ye kadar mağazada.</p>
 </div>
+</details>
 </article>
 </div>
+</div>
+</section>
 </main>
 <footer>
 <div class="wrap">
@@ -430,6 +470,40 @@
     dlg.addEventListener('click', e => { if (e.target === dlg || e.target === img.parentNode) dlg.close(); });
     dlg.addEventListener('close', () => { vid.pause(); vid.removeAttribute('src'); });
     dlg.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
+  })();
+  </script>
+<script>
+  // Wide screens: each post goes to the shorter of two columns, newest first.
+  (() => {
+    const list = document.querySelector('.news-columns'), posts = [...list.querySelectorAll(':scope > .post')], wide = matchMedia('(min-width: 1100px)');
+    const place = () => {
+      const ends = [1, 1];
+      posts.forEach(p => {
+        if (!wide.matches) { p.style.gridArea = ''; return; }
+        const c = ends[1] < ends[0] ? 1 : 0, rows = Math.ceil(p.offsetHeight) + 18;
+        p.style.gridArea = `${ends[c]} / ${c + 1} / span ${rows}`;
+        ends[c] += rows;
+      });
+      list.classList.toggle('placed', wide.matches);
+    };
+    // A link to a post, or to a heading inside it, opens that post.
+    const show = () => {
+      const target = location.hash && document.getElementById(location.hash.slice(1)), post = target && target.closest('.post');
+      const more = post && post.querySelector('.post-more');
+      if (more) more.open = true;
+      place();
+      if (post) target.scrollIntoView({ behavior: 'instant' });
+    };
+    show();
+    addEventListener('hashchange', show);
+    list.addEventListener('click', e => {
+      if (e.target.closest('a[href="' + location.hash + '"]')) return show();
+      const head = e.target.closest('.post > .post-body'), more = head && head.nextElementSibling;
+      if (more && !e.target.closest('a') && !String(getSelection())) more.open = !more.open;
+    });
+    const seen = new ResizeObserver(place);
+    posts.forEach(p => seen.observe(p));
+    wide.addEventListener('change', place);
   })();
   </script>
 <!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "3d07dcf5b8f9496196541973a854a213"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->

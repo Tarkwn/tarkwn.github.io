@@ -12,7 +12,7 @@
 <meta content="Les nouveautés des jeux Tarkwn." property="og:description"/>
 <meta content="https://tarkwn.com/assets/inkfall/feature.jpg?v=2" property="og:image"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<link href="/assets/site.css?v=23" rel="stylesheet"/>
+<link href="/assets/site.css?v=24" rel="stylesheet"/>
 <link rel="alternate" hreflang="en" href="https://tarkwn.com/news/">
 <link rel="alternate" hreflang="tr" href="https://tarkwn.com/tr/news/">
 <link rel="alternate" hreflang="de" href="https://tarkwn.com/de/news/">
@@ -25,7 +25,7 @@
 <link rel="alternate" hreflang="id" href="https://tarkwn.com/id/news/">
 <link rel="alternate" hreflang="x-default" href="https://tarkwn.com/news/">
 </head>
-<body>
+<body class="wide">
 <header class="top">
 <div class="wrap">
 <a class="brand" href="/fr/"><span class="brand-dot"></span>TARKWN</a>
@@ -43,10 +43,11 @@
 <h1>Quoi de neuf</h1>
 <p class="lead">Mises à jour, événements et nouveaux contenus de nos jeux.</p>
 </div>
-<section aria-labelledby="upcoming-title" class="news-upcoming" id="upcoming-updates">
+<section class="news-upcoming" id="upcoming-updates">
 <div class="wrap">
 <h2 class="section-title" id="upcoming-title">Mises à jour à venir</h2>
-<div class="news-list">
+<div class="news-list news-columns">
+<!-- Upcoming updates first, then released posts, newest first. Copy an <article> block to add a new one. -->
 <article class="post" id="inkfall-ios">
 <img alt="Un téléphone affichant la couverture d'Inkfall : le joueur face à un boss géant et sa horde" class="post-cover" height="720" src="/assets/inkfall/ios-soon.webp?v=1" width="1280"/>
 <div class="post-body">
@@ -61,6 +62,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag tag-soon">BIENTÔT</span><span>Inkfall · prochaine mise à jour</span></div>
 <h3>Trois nouvelles armes arrivent</h3>
 <p>Le lance-flammes, l'arbalète et le lance-scies rejoignent l'arsenal d'Inkfall dans la prochaine mise à jour.</p>
+</div>
+<details class="post-more">
+<summary>Détails</summary>
+<div class="post-body">
 <ul>
 <li><strong>Lance-flammes</strong> : un jet de feu continu contre les groupes proches. Les zombies touchés continuent de brûler.</li>
 <li><strong>Arbalète</strong> : lente et puissante. Un seul carreau traverse toute une file de zombies.</li>
@@ -68,18 +73,18 @@
 </ul>
 <p>Le clip montre chaque arme avec l'une de ses propres évolutions : Terre brûlée laisse le sol en flammes, Triple carreau tire trois carreaux à la fois et Scies jumelles lance deux scies côte à côte.</p>
 </div>
+</details>
 </article>
-</div>
-</div>
-</section>
-<div class="wrap news-list">
-<!-- Newest post first. Copy an <article> block to add a new one. -->
 <article class="post" id="inkfall-0-6-2">
 <img alt="La Vieille Bibliothèque : hautes étagères, table de lecture et tapis rouges dans une lumière chaude" class="post-cover" height="720" src="/assets/inkfall/maps/old-library.webp?v=1" width="1280"/>
 <div class="post-body">
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">NOTES DE MISE À JOUR</span><span>Inkfall 0.6.2</span><time datetime="2026-12-27">27 décembre 2026</time></div>
 <h2>Un début plus doux</h2>
 <p>Les premières hordes frappent moins fort, les nouveaux zombies arrivent à mesure que vous débloquez des cartes, et les marques de lanterne géantes de la Vieille Bibliothèque sont corrigées.</p>
+</div>
+<details class="post-more">
+<summary>Détails</summary>
+<div class="post-body">
 <ul>
 <li>Chacune des trois premières hordes augmente désormais les dégâts ennemis de 8 % (contre 15 % avant). Après la troisième horde, les ennemis infligent 1,26x dégâts (contre 1,52x).</li>
 <li>Les hordes quatre à neuf les augmentent désormais de 19 % chacune (contre 15 %) : la fin de partie reste donc à peu près aussi dangereuse qu’avant, avec 3,58x après la neuvième horde (contre 3,52x).</li>
@@ -106,6 +111,7 @@
 <p>Merci pour tous vos avis, retours et signalements de bugs, continuez !</p>
 <a class="more" href="https://play.google.com/store/apps/details?id=com.tarkwn.Inkfall">Mettre à jour sur Google Play →</a>
 </div>
+</details>
 </article>
 <article class="post" id="inkfall-0-6-1">
 <img alt="Le nouveau Donjon : une rangée de cellules à barreaux éventrées, éclairée par des torches" class="post-cover" height="720" src="/assets/inkfall/maps/dungeon-rebuilt.webp?v=2" width="1280"/>
@@ -113,6 +119,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">NOTES DE MISE À JOUR</span><span>Inkfall 0.6.1</span><time datetime="2026-12-25">25 décembre 2026</time></div>
 <h2>Le Donjon, entièrement refait</h2>
 <p>Un nouveau Donjon, l’évolution Cercle de feu, une musique pour chaque carte et le signalement de bugs depuis le jeu.</p>
+</div>
+<details class="post-more">
+<summary>Détails</summary>
+<div class="post-body">
 <ul>
 <li>Reconstruit de zéro : trois vastes salles avec des rangées de cellules à barreaux, des murs éclairés par des torches, des chaînes, des cages de fer et de grandes portes voûtées.</li>
 <li>Certaines cellules sont éventrées, deux côte à côte, et vous pouvez les traverser pour rejoindre la salle suivante.</li>
@@ -175,6 +185,7 @@
 <p>Merci pour tous vos avis et retours, continuez !</p>
 <a class="more" href="https://play.google.com/store/apps/details?id=com.tarkwn.Inkfall">Mettre à jour sur Google Play →</a>
 </div>
+</details>
 </article>
 <article class="post" id="inkfall-0-6-0">
 <video aria-label="Tête-de-Fer, le Vomisseur et la Pustule pendant une partie d’Inkfall" autoplay="" class="post-cover" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/zombies/zombies-reel-poster-fr.jpg?v=5" preload="metadata" src="/assets/inkfall/zombies/zombies-reel-fr.mp4?v=5" width="1280"></video>
@@ -182,6 +193,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag tag-big-update">MISE À JOUR MAJEURE</span><span class="tag">NOTES DE MISE À JOUR</span><span>Inkfall 0.6.0</span><time datetime="2026-12-24">24 décembre 2026</time></div>
 <h2>Deux nouvelles cartes, deux nouveaux zombies</h2>
 <p>La Gare abandonnée et l’Observatoire en ruine ouvrent leurs portes, le Vomisseur et la Pustule rejoignent la horde. Une récompense du jour et un deuxième arbre de talents arrivent aussi.</p>
+</div>
+<details class="post-more">
+<summary>Détails</summary>
+<div class="post-body">
 <h3 id="new-maps" style="scroll-margin-top: 84px">Deux nouvelles cartes</h3>
 <div class="gallery gallery-wide">
 <video aria-label="Un lent survol de la Gare abandonnée" autoplay="" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/maps/station-poster.jpg?v=1" preload="metadata" src="/assets/inkfall/maps/station.mp4?v=1" width="1280"></video>
@@ -228,11 +243,17 @@
 </ul>
 <a class="more" href="https://play.google.com/store/apps/details?id=com.tarkwn.Inkfall">Mettre à jour sur Google Play →</a>
 </div>
+</details>
 </article>
 <article class="post" id="inkfall-0-5-2">
 <div class="post-body">
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">NOTES DE MISE À JOUR</span><time datetime="2026-12-19">19 décembre 2026</time></div>
 <h2>Inkfall 0.5.2</h2>
+<p>Correction du suivi des défis et amélioration des descriptions et des indices.</p>
+</div>
+<details class="post-more">
+<summary>Détails</summary>
+<div class="post-body">
 <ul>
 <li>Roche bouillante comptabilise désormais les ennemis qui meurent en brûlant dans une flaque d’acide.</li>
 <li>Le suivi de la progression a été corrigé pour les défis de gel, de route, d’arme de départ et les défis quotidiens.</li>
@@ -240,12 +261,18 @@
 <li>Dans la version <a class="more" href="#inkfall-weapons-and-maps">0.5.1</a>, au niveau d’amélioration maximal, les relances sont passées de 11 à 5 et les bannissements de 10 à 4.</li>
 </ul>
 </div>
+</details>
 </article>
 <article class="post" id="inkfall-weapons-and-maps">
 <video aria-label="Le M4A1, la PPSh-41 et le lance-grenades tour à tour face à une foule de zombies" autoplay="" class="post-cover" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/guns/guns-reel-poster.jpg?v=1" preload="auto" src="/assets/inkfall/guns/guns-reel.mp4?v=1" width="1280"></video>
 <div class="post-body">
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag tag-big-update">MISE À JOUR MAJEURE</span><span class="tag">NOTES DE MISE À JOUR</span><span>Inkfall 0.5.1 · <time datetime="2026-12-18">18 décembre 2026</time></span></div>
 <h2>Trois nouvelles armes et des cartes remaniées</h2>
+<p>Le M4A1, le PPSh-41 et le lance-grenades rejoignent l’arsenal. Toutes les cartes existantes ont été entièrement recréées.</p>
+</div>
+<details class="post-more">
+<summary>Détails</summary>
+<div class="post-body">
 <h3>Changements de cette version</h3>
 <ul>
 <li>Coopération en ligne jusqu’à 4 joueurs.</li>
@@ -297,6 +324,7 @@
 </div>
 <p>Le nouveau rendu est aussi optimisé pour le mode Performance, les téléphones plus modestes en profitent donc aussi.</p>
 </div>
+</details>
 </article>
 <script>
     (() => {
@@ -353,6 +381,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">INKFALL</span><time datetime="2026-12-12">12 décembre 2026</time></div>
 <h2>La Lune de sang se lève</h2>
 <p>Notre plus grosse mise à jour d'Inkfall à ce jour ajoute une toute nouvelle difficulté et rend le jeu plus fluide sur tous les téléphones.</p>
+</div>
+<details class="post-more">
+<summary>Détails</summary>
+<div class="post-body">
 <ul>
 <li><b>Difficulté Lune de sang :</b> une façon plus corsée de jouer chaque carte, avec des zombies plus forts et plus mortels.</li>
 <li><b>Gros gain de performances</b>, surtout sur les téléphones d'entrée de gamme.</li>
@@ -368,6 +400,7 @@
 </ul>
 <a class="more" href="https://play.google.com/store/apps/details?id=com.tarkwn.Inkfall">Mettre à jour sur Google Play →</a>
 </div>
+</details>
 </article>
 <article class="post" id="winter-holiday-pack">
 <img alt="Les chapeaux Père Noël, Lutin et Étoile du Pack Fêtes d'hiver" class="post-cover" height="720" src="/assets/inkfall/holiday.webp" width="1280"/>
@@ -375,6 +408,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">INKFALL</span><time datetime="2026-12-01">1er décembre 2026</time></div>
 <h2>Pack Fêtes d'hiver</h2>
 <p>Les fêtes ont rejoint la horde. Pour une durée limitée, la boutique du jeu propose un pack festif pour votre bonhomme.</p>
+</div>
+<details class="post-more">
+<summary>Détails</summary>
+<div class="post-body">
 <ul>
 <li><b>Trois chapeaux de fête :</b> Père Noël, Lutin et Étoile.</li>
 <li><b>Contour sucre d'orge</b> pour votre personnage.</li>
@@ -383,8 +420,11 @@
 </ul>
 <p>Disponible dans la boutique jusqu'au 6 janvier 2027.</p>
 </div>
+</details>
 </article>
 </div>
+</div>
+</section>
 </main>
 <footer>
 <div class="wrap">
@@ -430,6 +470,40 @@
     dlg.addEventListener('click', e => { if (e.target === dlg || e.target === img.parentNode) dlg.close(); });
     dlg.addEventListener('close', () => { vid.pause(); vid.removeAttribute('src'); });
     dlg.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
+  })();
+  </script>
+<script>
+  // Wide screens: each post goes to the shorter of two columns, newest first.
+  (() => {
+    const list = document.querySelector('.news-columns'), posts = [...list.querySelectorAll(':scope > .post')], wide = matchMedia('(min-width: 1100px)');
+    const place = () => {
+      const ends = [1, 1];
+      posts.forEach(p => {
+        if (!wide.matches) { p.style.gridArea = ''; return; }
+        const c = ends[1] < ends[0] ? 1 : 0, rows = Math.ceil(p.offsetHeight) + 18;
+        p.style.gridArea = `${ends[c]} / ${c + 1} / span ${rows}`;
+        ends[c] += rows;
+      });
+      list.classList.toggle('placed', wide.matches);
+    };
+    // A link to a post, or to a heading inside it, opens that post.
+    const show = () => {
+      const target = location.hash && document.getElementById(location.hash.slice(1)), post = target && target.closest('.post');
+      const more = post && post.querySelector('.post-more');
+      if (more) more.open = true;
+      place();
+      if (post) target.scrollIntoView({ behavior: 'instant' });
+    };
+    show();
+    addEventListener('hashchange', show);
+    list.addEventListener('click', e => {
+      if (e.target.closest('a[href="' + location.hash + '"]')) return show();
+      const head = e.target.closest('.post > .post-body'), more = head && head.nextElementSibling;
+      if (more && !e.target.closest('a') && !String(getSelection())) more.open = !more.open;
+    });
+    const seen = new ResizeObserver(place);
+    posts.forEach(p => seen.observe(p));
+    wide.addEventListener('change', place);
   })();
   </script>
 <!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "3d07dcf5b8f9496196541973a854a213"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->

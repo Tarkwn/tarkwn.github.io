@@ -12,7 +12,7 @@
 <meta content="Yang baru di game Tarkwn." property="og:description"/>
 <meta content="https://tarkwn.com/assets/inkfall/feature.jpg?v=2" property="og:image"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<link href="/assets/site.css?v=23" rel="stylesheet"/>
+<link href="/assets/site.css?v=24" rel="stylesheet"/>
 <link rel="alternate" hreflang="en" href="https://tarkwn.com/news/">
 <link rel="alternate" hreflang="tr" href="https://tarkwn.com/tr/news/">
 <link rel="alternate" hreflang="de" href="https://tarkwn.com/de/news/">
@@ -25,7 +25,7 @@
 <link rel="alternate" hreflang="id" href="https://tarkwn.com/id/news/">
 <link rel="alternate" hreflang="x-default" href="https://tarkwn.com/news/">
 </head>
-<body>
+<body class="wide">
 <header class="top">
 <div class="wrap">
 <a class="brand" href="/id/"><span class="brand-dot"></span>TARKWN</a>
@@ -43,10 +43,11 @@
 <h1>Yang baru</h1>
 <p class="lead">Pembaruan, acara, dan konten baru di game kami.</p>
 </div>
-<section aria-labelledby="upcoming-title" class="news-upcoming" id="upcoming-updates">
+<section class="news-upcoming" id="upcoming-updates">
 <div class="wrap">
 <h2 class="section-title" id="upcoming-title">Pembaruan mendatang</h2>
-<div class="news-list">
+<div class="news-list news-columns">
+<!-- Upcoming updates first, then released posts, newest first. Copy an <article> block to add a new one. -->
 <article class="post" id="inkfall-ios">
 <img alt="Ponsel yang menampilkan sampul Inkfall: pemain berhadapan dengan bos raksasa dan gerombolannya" class="post-cover" height="720" src="/assets/inkfall/ios-soon.webp?v=1" width="1280"/>
 <div class="post-body">
@@ -61,6 +62,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag tag-soon">SEGERA HADIR</span><span>Inkfall · pembaruan berikutnya</span></div>
 <h3>Tiga senjata baru segera hadir</h3>
 <p>Penyembur Api, Busur Silang, dan Pelontar Gergaji bergabung ke gudang senjata Inkfall di pembaruan berikutnya.</p>
+</div>
+<details class="post-more">
+<summary>Detail</summary>
+<div class="post-body">
 <ul>
 <li><strong>Penyembur Api</strong>: semburan api tanpa henti untuk kerumunan di dekatmu. Zombi yang terkena akan terus terbakar.</li>
 <li><strong>Busur Silang</strong>: lambat tetapi kuat. Satu anak panah menembus satu barisan zombi.</li>
@@ -68,18 +73,18 @@
 </ul>
 <p>Klip ini menampilkan setiap senjata dengan salah satu evolusinya sendiri: Bumi Hangus meninggalkan tanah yang terbakar, Panah Tiga menembakkan tiga anak panah sekaligus, dan Gergaji Kembar meluncurkan dua gergaji berdampingan.</p>
 </div>
+</details>
 </article>
-</div>
-</div>
-</section>
-<div class="wrap news-list">
-<!-- Newest post first. Copy an <article> block to add a new one. -->
 <article class="post" id="inkfall-0-6-2">
 <img alt="Perpustakaan Tua: rak buku tinggi, meja baca, dan karpet merah dalam cahaya hangat" class="post-cover" height="720" src="/assets/inkfall/maps/old-library.webp?v=1" width="1280"/>
 <div class="post-body">
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">CATATAN PEMBARUAN</span><span>Inkfall 0.6.2</span><time datetime="2026-12-27">27 Desember 2026</time></div>
 <h2>Awal yang lebih ringan</h2>
 <p>Gerombolan awal memberi damage lebih kecil, zombi baru datang seiring kamu membuka peta, dan tanda lentera raksasa di Perpustakaan Tua sudah diperbaiki.</p>
+</div>
+<details class="post-more">
+<summary>Detail</summary>
+<div class="post-body">
 <ul>
 <li>Masing-masing dari tiga gerombolan pertama kini menaikkan damage musuh sebesar 8% (sebelumnya 15%). Setelah gerombolan ketiga, musuh memberi damage 1,26x (sebelumnya 1,52x).</li>
 <li>Gerombolan keempat hingga kesembilan kini menaikkannya masing-masing 19% (sebelumnya 15%), jadi akhir permainan tetap hampir sama berbahayanya: 3,58x setelah gerombolan kesembilan (sebelumnya 3,52x).</li>
@@ -106,6 +111,7 @@
 <p>Terima kasih atas semua ulasan, masukan, dan laporan bugmu, teruslah menulis!</p>
 <a class="more" href="https://play.google.com/store/apps/details?id=com.tarkwn.Inkfall">Perbarui di Google Play →</a>
 </div>
+</details>
 </article>
 <article class="post" id="inkfall-0-6-1">
 <img alt="Penjara Bawah Tanah baru: deretan sel berjeruji yang jebol, diterangi obor" class="post-cover" height="720" src="/assets/inkfall/maps/dungeon-rebuilt.webp?v=2" width="1280"/>
@@ -113,6 +119,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">CATATAN PEMBARUAN</span><span>Inkfall 0.6.1</span><time datetime="2026-12-25">25 Desember 2026</time></div>
 <h2>Penjara Bawah Tanah, dibangun ulang</h2>
 <p>Penjara Bawah Tanah baru, evolusi Cincin Api, musik untuk setiap peta, dan cara melaporkan bug dari dalam game.</p>
+</div>
+<details class="post-more">
+<summary>Detail</summary>
+<div class="post-body">
 <ul>
 <li>Dibangun ulang dari nol: tiga aula luas dengan deretan sel berjeruji, dinding berobor, rantai, kandang besi, dan gerbang lengkung besar.</li>
 <li>Beberapa sel jebol, dua bersebelahan, dan kamu bisa berjalan melewatinya ke aula berikutnya.</li>
@@ -175,6 +185,7 @@
 <p>Terima kasih atas semua ulasan dan masukanmu, teruslah menulis!</p>
 <a class="more" href="https://play.google.com/store/apps/details?id=com.tarkwn.Inkfall">Perbarui di Google Play →</a>
 </div>
+</details>
 </article>
 <article class="post" id="inkfall-0-6-0">
 <video aria-label="Kepala Besi, Pemuntah, dan Bisul saat bermain Inkfall" autoplay="" class="post-cover" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/zombies/zombies-reel-poster-id.jpg?v=5" preload="metadata" src="/assets/inkfall/zombies/zombies-reel-id.mp4?v=5" width="1280"></video>
@@ -182,6 +193,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag tag-big-update">PEMBARUAN BESAR</span><span class="tag">CATATAN PEMBARUAN</span><span>Inkfall 0.6.0</span><time datetime="2026-12-24">24 Desember 2026</time></div>
 <h2>Dua peta baru, dua zombi baru</h2>
 <p>Stasiun Terbengkalai dan Observatorium Rusak dibuka, Pemuntah dan Bisul bergabung dengan gerombolan. Hadiah harian dan pohon keahlian kedua juga hadir.</p>
+</div>
+<details class="post-more">
+<summary>Detail</summary>
+<div class="post-body">
 <h3 id="new-maps" style="scroll-margin-top: 84px">Dua peta baru</h3>
 <div class="gallery gallery-wide">
 <video aria-label="Terbang perlahan di atas Stasiun Terbengkalai" autoplay="" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/maps/station-poster.jpg?v=1" preload="metadata" src="/assets/inkfall/maps/station.mp4?v=1" width="1280"></video>
@@ -228,11 +243,17 @@
 </ul>
 <a class="more" href="https://play.google.com/store/apps/details?id=com.tarkwn.Inkfall">Perbarui di Google Play →</a>
 </div>
+</details>
 </article>
 <article class="post" id="inkfall-0-5-2">
 <div class="post-body">
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">CATATAN PEMBARUAN</span><time datetime="2026-12-19">19 Desember 2026</time></div>
 <h2>Inkfall 0.5.2</h2>
+<p>Pelacakan progres tantangan diperbaiki, dan deskripsi serta petunjuk diperjelas.</p>
+</div>
+<details class="post-more">
+<summary>Detail</summary>
+<div class="post-body">
 <ul>
 <li>Batu Mendidih kini menghitung musuh yang mati saat terbakar di genangan asam.</li>
 <li>Pelacakan progres untuk tantangan pembekuan, jalan, senjata awal, dan tantangan harian diperbaiki.</li>
@@ -240,12 +261,18 @@
 <li>Pada versi <a class="more" href="#inkfall-weapons-and-maps">0.5.1</a>, jumlah Acak Ulang pada peningkatan maksimum turun dari 11 menjadi 5, dan Singkirkan turun dari 10 menjadi 4.</li>
 </ul>
 </div>
+</details>
 </article>
 <article class="post" id="inkfall-weapons-and-maps">
 <video aria-label="M4A1, PPSh-41, dan Pelontar Granat bergantian melawan kerumunan zombi" autoplay="" class="post-cover" height="720" loop="" muted="" playsinline="" poster="/assets/inkfall/guns/guns-reel-poster.jpg?v=1" preload="auto" src="/assets/inkfall/guns/guns-reel.mp4?v=1" width="1280"></video>
 <div class="post-body">
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag tag-big-update">PEMBARUAN BESAR</span><span class="tag">CATATAN PEMBARUAN</span><span>Inkfall 0.5.1 · <time datetime="2026-12-18">18 Desember 2026</time></span></div>
 <h2>Tiga senjata baru dan peta yang diperbarui</h2>
+<p>M4A1, PPSh-41, dan Pelontar Granat menambah pilihan senjata. Semua peta yang ada dibangun ulang dari awal.</p>
+</div>
+<details class="post-more">
+<summary>Detail</summary>
+<div class="post-body">
 <h3>Perubahan dalam versi ini</h3>
 <ul>
 <li>Kooperatif online untuk hingga 4 pemain.</li>
@@ -297,6 +324,7 @@
 </div>
 <p>Tampilan baru ini juga disesuaikan untuk mode Performa, jadi ponsel kelas bawah juga mendapatkannya.</p>
 </div>
+</details>
 </article>
 <script>
     (() => {
@@ -353,6 +381,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">INKFALL</span><time datetime="2026-12-12">12 Desember 2026</time></div>
 <h2>Bulan Darah terbit</h2>
 <p>Pembaruan Inkfall terbesar kami sejauh ini menambahkan tingkat kesulitan baru dan membuat game berjalan lebih mulus di semua ponsel.</p>
+</div>
+<details class="post-more">
+<summary>Detail</summary>
+<div class="post-body">
 <ul>
 <li><b>Kesulitan Bulan Darah:</b> cara yang lebih berat untuk memainkan setiap peta, dengan zombi yang lebih kuat dan mematikan.</li>
 <li><b>Peningkatan performa besar</b>, terutama di ponsel kelas bawah.</li>
@@ -368,6 +400,7 @@
 </ul>
 <a class="more" href="https://play.google.com/store/apps/details?id=com.tarkwn.Inkfall">Perbarui di Google Play →</a>
 </div>
+</details>
 </article>
 <article class="post" id="winter-holiday-pack">
 <img alt="Topi Sinterklas, Peri, dan Bintang dari Paket Liburan Musim Dingin" class="post-cover" height="720" src="/assets/inkfall/holiday.webp" width="1280"/>
@@ -375,6 +408,10 @@
 <div class="post-meta"><img alt="" src="/assets/icon-inkfall.webp?v=2"/><span class="tag">INKFALL</span><time datetime="2026-12-01">1 Desember 2026</time></div>
 <h2>Paket Liburan Musim Dingin</h2>
 <p>Musim liburan sudah sampai ke gerombolan. Untuk waktu terbatas, toko dalam game punya paket meriah untuk manusia lidimu.</p>
+</div>
+<details class="post-more">
+<summary>Detail</summary>
+<div class="post-body">
 <ul>
 <li><b>Tiga topi liburan:</b> Sinterklas, Peri, dan Bintang.</li>
 <li><b>Garis tepi permen tongkat</b> untuk karaktermu.</li>
@@ -383,8 +420,11 @@
 </ul>
 <p>Tersedia di toko hingga 6 Januari 2027.</p>
 </div>
+</details>
 </article>
 </div>
+</div>
+</section>
 </main>
 <footer>
 <div class="wrap">
@@ -430,6 +470,40 @@
     dlg.addEventListener('click', e => { if (e.target === dlg || e.target === img.parentNode) dlg.close(); });
     dlg.addEventListener('close', () => { vid.pause(); vid.removeAttribute('src'); });
     dlg.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
+  })();
+  </script>
+<script>
+  // Wide screens: each post goes to the shorter of two columns, newest first.
+  (() => {
+    const list = document.querySelector('.news-columns'), posts = [...list.querySelectorAll(':scope > .post')], wide = matchMedia('(min-width: 1100px)');
+    const place = () => {
+      const ends = [1, 1];
+      posts.forEach(p => {
+        if (!wide.matches) { p.style.gridArea = ''; return; }
+        const c = ends[1] < ends[0] ? 1 : 0, rows = Math.ceil(p.offsetHeight) + 18;
+        p.style.gridArea = `${ends[c]} / ${c + 1} / span ${rows}`;
+        ends[c] += rows;
+      });
+      list.classList.toggle('placed', wide.matches);
+    };
+    // A link to a post, or to a heading inside it, opens that post.
+    const show = () => {
+      const target = location.hash && document.getElementById(location.hash.slice(1)), post = target && target.closest('.post');
+      const more = post && post.querySelector('.post-more');
+      if (more) more.open = true;
+      place();
+      if (post) target.scrollIntoView({ behavior: 'instant' });
+    };
+    show();
+    addEventListener('hashchange', show);
+    list.addEventListener('click', e => {
+      if (e.target.closest('a[href="' + location.hash + '"]')) return show();
+      const head = e.target.closest('.post > .post-body'), more = head && head.nextElementSibling;
+      if (more && !e.target.closest('a') && !String(getSelection())) more.open = !more.open;
+    });
+    const seen = new ResizeObserver(place);
+    posts.forEach(p => seen.observe(p));
+    wide.addEventListener('change', place);
   })();
   </script>
 <!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "3d07dcf5b8f9496196541973a854a213"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->
